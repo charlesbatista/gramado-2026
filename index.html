@@ -3,664 +3,682 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Gramado 2026 — Diário de viagem</title>
-<meta name="description" content="Roteiro dia a dia da viagem a Gramado e Canela, de 28 de novembro a 6 de dezembro de 2026.">
+<title>Gramado 2026 · Agenda</title>
+<meta name="description" content="Agenda da viagem a Gramado e Canela, de 28/11 a 6/12/2026, com o evento de agora e o próximo.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#f3eadb" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#1b1916" media="(prefers-color-scheme: dark)">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400..600&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16161a" media="(prefers-color-scheme: dark)">
 <style>
 :root{
-  --paper:#f3eadb; --page:#fbf6ec; --ink:#2a2420; --soft:#6b5f54; --line:#dccfb6;
-  --pine:#2f4a3c; --wine:#8a2d2d; --gold:#a97c2f; --wash:#efe4cf; --now:#fff3d2;
-  --shadow:0 1px 2px rgba(60,40,10,.08), 0 18px 50px -20px rgba(60,40,10,.35);
-  --display:"Fraunces", "Iowan Old Style", Georgia, serif;
-  --body:"Source Serif 4", "Iowan Old Style", Georgia, serif;
-  --ui: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --bg:#f5f5f7; --surface:#ffffff; --surface2:#fafafb; --ink:#1f1f24; --soft:#66666f; --faint:#9a9aa3;
+  --line:#e4e4ea; --line2:#f0f0f4; --accent:#5b5fc7; --accent-ink:#fff; --now:#d13438;
+  --c-voo:#2f6fde; --c-estrada:#6b7385; --c-passeio:#1f8a4c; --c-comer:#c06a12;
+  --c-show:#c2185b; --c-descanso:#0f8a8a; --c-trabalho:#5b5fc7;
+  --tint:12%; --shadow:0 8px 30px -12px rgba(20,20,40,.25);
+  --hh:64px; --gut:52px;
+  --ui: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
 }
 @media (prefers-color-scheme: dark){
   :root{
-    --paper:#151310; --page:#1e1b17; --ink:#ebe2d1; --soft:#a89a88; --line:#3a342b;
-    --pine:#9fc4ab; --wine:#e39384; --gold:#d8ae62; --wash:#26221c; --now:#33290f;
-    --shadow:0 1px 2px rgba(0,0,0,.4), 0 18px 50px -20px rgba(0,0,0,.8);
+    --bg:#16161a; --surface:#1f1f25; --surface2:#1b1b20; --ink:#ececf1; --soft:#a3a3ad; --faint:#6e6e78;
+    --line:#2e2e36; --line2:#25252c; --accent:#8f93f5; --accent-ink:#121216; --now:#ff6b6e;
+    --c-voo:#6aa2ff; --c-estrada:#9aa3b5; --c-passeio:#4cc584; --c-comer:#f0a04b;
+    --c-show:#f06293; --c-descanso:#3cc4c4; --c-trabalho:#8f93f5;
+    --tint:20%; --shadow:0 8px 30px -12px rgba(0,0,0,.7);
   }
 }
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%; scroll-behavior:smooth}
-body{
-  margin:0; background:var(--paper); color:var(--ink);
-  font-family:var(--body); font-size:17px; line-height:1.6;
-  -webkit-font-smoothing:antialiased;
-}
+html,body{height:100%}
+body{margin:0; background:var(--bg); color:var(--ink); font-family:var(--ui); font-size:15px; line-height:1.4; -webkit-font-smoothing:antialiased; -webkit-text-size-adjust:100%}
+button{font:inherit; color:inherit; background:none; border:0; cursor:pointer; padding:0}
 a{color:inherit}
-button{font:inherit; color:inherit; cursor:pointer}
-:focus-visible{outline:2px solid var(--gold); outline-offset:2px; border-radius:4px}
+:focus-visible{outline:2px solid var(--accent); outline-offset:2px; border-radius:6px}
 
-/* ---------- barra de capítulos ---------- */
-.tabs{
-  position:sticky; top:0; z-index:20;
-  background:color-mix(in srgb, var(--paper) 92%, transparent);
-  backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px);
-  border-bottom:1px solid var(--line);
-}
-.tabs-inner{
-  display:flex; gap:6px; overflow-x:auto; padding:10px 16px;
-  max-width:820px; margin:0 auto; scrollbar-width:none;
-}
-.tabs-inner::-webkit-scrollbar{display:none}
-.tab{
-  flex:0 0 auto; border:1px solid var(--line); background:transparent;
-  border-radius:10px; padding:6px 10px 5px; min-width:52px; text-align:center;
-  text-decoration:none; line-height:1.15;
-}
-.tab small{display:block; font-family:var(--ui); font-size:10px; letter-spacing:.08em; text-transform:uppercase; color:var(--soft)}
-.tab b{display:block; font-family:var(--display); font-weight:500; font-size:18px}
-.tab.wide b{font-size:14px; padding:3px 2px 2px}
-.tab[aria-current="page"]{background:var(--pine); border-color:var(--pine); color:var(--page)}
-.tab[aria-current="page"] small{color:inherit; opacity:.75}
-.tab.today:not([aria-current="page"]){border-color:var(--gold); box-shadow:inset 0 -3px 0 var(--gold)}
+.app{display:flex; flex-direction:column; height:100dvh; max-width:1400px; margin:0 auto}
 
-/* ---------- a página ---------- */
-.book{max-width:820px; margin:0 auto; padding:18px 12px 110px}
-.page{
-  position:relative; background:var(--page); border:1px solid var(--line);
-  border-radius:4px 14px 14px 4px; box-shadow:var(--shadow);
-  padding:30px 22px 34px; min-height:70vh;
-  animation:turn .35s ease both;
-}
-.page::before{ /* lombada */
-  content:""; position:absolute; inset:0 auto 0 0; width:14px; pointer-events:none;
-  background:linear-gradient(90deg, rgba(0,0,0,.10), rgba(0,0,0,0)); border-radius:4px 0 0 4px;
-}
-@keyframes turn{from{opacity:0; transform:translateX(14px)} to{opacity:1; transform:none}}
-@media (prefers-reduced-motion: reduce){.page{animation:none} html{scroll-behavior:auto}}
-@media (min-width:700px){
-  body{font-size:18px}
-  .book{padding:34px 24px 120px}
-  .page{padding:56px 64px 60px}
-}
-.running{
-  display:flex; justify-content:space-between; gap:12px;
-  font-family:var(--ui); font-size:10.5px; letter-spacing:.14em; text-transform:uppercase;
-  color:var(--soft); border-bottom:1px solid var(--line); padding-bottom:10px; margin-bottom:26px;
-}
-h1,h2,h3{font-family:var(--display); font-weight:400; line-height:1.1; margin:0; text-wrap:balance}
-.kicker{font-family:var(--ui); font-size:11px; letter-spacing:.2em; text-transform:uppercase; color:var(--wine); margin:0 0 10px}
-.chapter-title{font-size:clamp(34px, 9vw, 54px); font-variation-settings:"opsz" 144; letter-spacing:-.01em}
-.chapter-title em{font-style:italic; color:var(--pine)}
-.dateline{font-style:italic; color:var(--soft); margin:10px 0 0}
-.intro{margin:22px 0 0; text-wrap:pretty}
-.intro::first-letter{
-  font-family:var(--display); float:left; font-size:3.5em; line-height:.85;
-  padding:6px 8px 0 0; color:var(--wine); font-weight:500;
-}
-.facts{display:flex; flex-wrap:wrap; gap:6px 8px; margin:20px 0 0; padding:0; list-style:none}
-.facts li{font-family:var(--ui); font-size:12px; border:1px solid var(--line); border-radius:999px; padding:4px 10px; color:var(--soft)}
-.facts b{color:var(--ink); font-weight:600}
-.orn{text-align:center; color:var(--gold); font-size:20px; margin:28px 0 10px; letter-spacing:.5em}
+/* barra superior */
+.top{display:flex; align-items:center; gap:10px; padding:10px 16px; padding-top:calc(10px + env(safe-area-inset-top)); background:var(--surface); border-bottom:1px solid var(--line)}
+.brand{flex:1; min-width:0}
+.brand b{display:block; font-size:17px; letter-spacing:-.01em}
+.brand span{display:block; font-size:12px; color:var(--soft); font-variant-numeric:tabular-nums; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.btn{display:inline-block; border:1px solid var(--line); border-radius:8px; padding:7px 11px; font-size:13px; font-weight:600; background:var(--surface); white-space:nowrap; text-decoration:none}
+.btn:hover{background:var(--surface2)}
+.seg{display:inline-flex; border:1px solid var(--line); border-radius:8px; overflow:hidden}
+.seg button{padding:7px 11px; font-size:13px; font-weight:600; color:var(--soft)}
+.seg button[aria-pressed="true"]{background:var(--accent); color:var(--accent-ink)}
+.seg button + button{border-left:1px solid var(--line)}
 
-/* ---------- linha do tempo ---------- */
-.tl{list-style:none; margin:0; padding:0}
-.it{
-  display:grid; grid-template-columns:70px 1fr; column-gap:12px;
-  padding:20px 0; border-top:1px solid var(--line); position:relative;
-}
-.it:first-child{border-top:0}
-@media (min-width:700px){.it{grid-template-columns:86px 1fr; column-gap:22px}}
-.time{font-family:var(--display); font-size:22px; font-weight:500; line-height:1.15; font-variant-numeric:tabular-nums; color:var(--pine)}
-.time small{display:block; font-family:var(--ui); font-size:9px; letter-spacing:.06em; text-transform:uppercase; color:var(--soft); margin-top:5px; font-weight:400}
-.it h3{font-size:22px; font-weight:500; letter-spacing:-.005em}
-.place{margin:4px 0 0; font-size:14.5px; color:var(--soft)}
-.place a{text-decoration:underline; text-decoration-color:var(--line); text-underline-offset:3px}
-.it p.txt{margin:10px 0 0; text-wrap:pretty}
-.why{
-  margin:12px 0 0; padding:10px 14px; background:var(--wash);
-  border-left:3px solid var(--gold); border-radius:0 8px 8px 0; font-style:italic; text-wrap:pretty;
-}
-.why b{font-style:normal; font-family:var(--ui); font-size:10.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--gold); display:block; margin-bottom:2px}
-.tags{display:flex; flex-wrap:wrap; gap:6px; margin:12px 0 0; padding:0; list-style:none}
-.tags li{font-family:var(--ui); font-size:11.5px; padding:3px 9px; border-radius:6px; background:var(--wash); color:var(--soft)}
-.tags li.t-ing{background:transparent; border:1px solid var(--wine); color:var(--wine)}
-.tags li.t-free{background:transparent; border:1px solid var(--pine); color:var(--pine)}
-.it.past{opacity:.5}
-.it.now{background:var(--now); margin:0 -12px; padding-left:12px; padding-right:12px; border-radius:10px; border-top-color:transparent}
-.it.now + .it{border-top-color:transparent}
-.badge{display:inline-block; font-family:var(--ui); font-size:10px; letter-spacing:.14em; text-transform:uppercase; background:var(--wine); color:var(--page); padding:2px 8px; border-radius:999px; margin-bottom:6px}
-.note{
-  margin:26px 0 0; padding:14px 16px; border:1px dashed var(--gold); border-radius:10px; font-size:15.5px; text-wrap:pretty;
-}
-.note b{font-family:var(--ui); font-size:10.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--gold); display:block; margin-bottom:4px}
+/* faixa de dias */
+.days{display:flex; gap:6px; overflow-x:auto; padding:8px 16px; background:var(--surface); border-bottom:1px solid var(--line); scrollbar-width:none}
+.days::-webkit-scrollbar{display:none}
+.day{flex:0 0 auto; min-width:50px; padding:5px 8px 6px; border-radius:10px; text-align:center; position:relative; border:1px solid transparent}
+.day small{display:block; font-size:10.5px; letter-spacing:.06em; text-transform:uppercase; color:var(--soft)}
+.day b{display:block; font-size:19px; font-weight:600; font-variant-numeric:tabular-nums; line-height:1.15}
+.day .dot{position:absolute; right:6px; top:6px; width:6px; height:6px; border-radius:50%; background:var(--c-trabalho)}
+.day[aria-current="date"]{background:var(--accent); color:var(--accent-ink)}
+.day[aria-current="date"] small{color:inherit; opacity:.8}
+.day[aria-current="date"] .dot{background:var(--accent-ink)}
+.day.today:not([aria-current="date"]) b{color:var(--now)}
+.day.today:not([aria-current="date"]){border-color:color-mix(in srgb, var(--now) 40%, transparent)}
+.day.info{min-width:56px}
+.day.info b{font-size:14px; padding:3px 0 2px}
 
-/* ---------- capa ---------- */
-.cover{text-align:center; padding-top:6vh}
-.cover .frame{border:1px solid var(--gold); padding:38px 18px 34px; position:relative}
-.cover .frame::after{content:""; position:absolute; inset:5px; border:1px solid var(--line); pointer-events:none}
-.cover h1{font-size:clamp(56px, 19vw, 120px); font-weight:300; font-variation-settings:"opsz" 144; letter-spacing:-.03em; color:var(--pine)}
-.cover h1 i{display:block; font-size:.32em; letter-spacing:.02em; color:var(--wine); margin-top:6px}
-.cover .sub{font-family:var(--ui); font-size:11px; letter-spacing:.24em; text-transform:uppercase; color:var(--soft); margin:0 0 18px}
-.cover .dates{font-style:italic; margin:18px 0 0}
-svg.pines{display:block; width:min(300px, 80%); margin:26px auto 0; color:var(--pine)}
-.today-card{
-  text-align:left; margin:28px 0 0; padding:18px 18px 16px; background:var(--wash);
-  border-radius:12px; border:1px solid var(--line);
-}
-.today-card .big{font-family:var(--display); font-size:30px; line-height:1.1; margin:2px 0 8px}
-.today-card p{margin:6px 0 0}
-.btn{
-  display:inline-block; margin-top:14px; background:var(--pine); color:var(--page);
-  text-decoration:none; border:0; border-radius:999px; padding:10px 18px; font-family:var(--ui); font-size:14px; font-weight:600;
-}
-.btn.ghost{background:transparent; color:var(--pine); border:1px solid var(--pine)}
-.toc{list-style:none; padding:0; margin:30px 0 0; text-align:left}
-.toc li{border-top:1px solid var(--line)}
-.toc a{display:grid; grid-template-columns:62px 1fr auto; gap:10px; align-items:baseline; padding:12px 2px; text-decoration:none}
-.toc .d{font-family:var(--ui); font-size:11px; letter-spacing:.08em; text-transform:uppercase; color:var(--soft)}
-.toc .t{font-family:var(--display); font-size:19px}
-.toc .t small{display:block; font-family:var(--body); font-size:14px; color:var(--soft); font-style:italic}
-.toc .n{font-family:var(--display); color:var(--gold); font-size:15px}
-.toc li.today a .t::after{content:" · hoje"; font-family:var(--ui); font-size:10px; letter-spacing:.14em; text-transform:uppercase; color:var(--wine)}
+/* cartões agora / a seguir */
+.cards{display:grid; grid-template-columns:1fr 1fr; gap:8px; padding:10px 16px; background:var(--bg)}
+.card{background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:10px 12px 11px 14px; min-width:0; text-align:left; position:relative; overflow:hidden; display:block; width:100%}
+.card::before{content:""; position:absolute; left:0; top:0; bottom:0; width:4px; background:var(--k, var(--line))}
+.card .lbl{font-size:10.5px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--soft); display:flex; align-items:center; gap:6px}
+.card .lbl i{width:7px; height:7px; border-radius:50%; background:var(--now); display:inline-block; animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.25}}
+.card .tt{font-weight:650; font-size:15px; margin-top:3px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.card .mt{font-size:12.5px; color:var(--soft); margin-top:2px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; font-variant-numeric:tabular-nums}
+.card .cd{font-size:12.5px; font-weight:650; color:var(--k, var(--ink)); margin-top:4px; font-variant-numeric:tabular-nums}
+.bar{height:4px; border-radius:4px; background:var(--line2); margin-top:7px; overflow:hidden}
+.bar span{display:block; height:100%; background:var(--k); border-radius:4px}
+.card.wide{grid-column:1 / -1}
+@media (min-width:760px){ .cards{padding:12px 16px} .card .tt{font-size:16.5px} }
 
-/* ---------- apêndice ---------- */
-.card{border:1px solid var(--line); border-radius:12px; padding:16px 16px 14px; margin:16px 0 0}
-.card h3{font-size:21px; font-weight:500}
-.card dl{display:grid; grid-template-columns:auto 1fr; gap:6px 14px; margin:12px 0 0; font-size:15.5px}
-.card dt{font-family:var(--ui); font-size:10.5px; letter-spacing:.12em; text-transform:uppercase; color:var(--soft); padding-top:4px}
-.card dd{margin:0}
-.sec{font-size:28px; margin:36px 0 4px}
-.check{list-style:none; padding:0; margin:12px 0 0}
+/* grade do calendário */
+.view{flex:1; min-height:0; overflow:auto; background:var(--surface); border-top:1px solid var(--line); position:relative; overscroll-behavior:contain}
+.cal{position:relative; min-width:100%; width:max-content}
+.cal:not(.week){width:100%}
+.ghead{position:sticky; top:0; z-index:6; display:flex; background:var(--surface); border-bottom:1px solid var(--line)}
+.gcorner{flex:0 0 var(--gut); position:sticky; left:0; background:var(--surface); z-index:7}
+.ghead button{flex:1 0 var(--colw); width:var(--colw); padding:8px 6px; text-align:left; border-left:1px solid var(--line)}
+.ghead small{display:block; font-size:10.5px; text-transform:uppercase; letter-spacing:.06em; color:var(--soft)}
+.ghead b{font-size:18px; font-weight:600}
+.ghead .today b{color:var(--now)}
+.ghead .sub{display:block; font-size:11.5px; color:var(--soft); white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.gbody{display:flex; position:relative; padding-top:8px}
+.gutter{flex:0 0 var(--gut); position:sticky; left:0; z-index:5; background:var(--surface)}
+.gutter div{height:var(--hh); position:relative}
+.gutter span{position:absolute; top:-7px; right:8px; font-size:11px; color:var(--faint); font-variant-numeric:tabular-nums}
+.col{flex:1 0 var(--colw); width:var(--colw); position:relative; border-left:1px solid var(--line);
+  background-image:linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(var(--line2) 1px, transparent 1px);
+  background-size:100% var(--hh), 100% calc(var(--hh) / 2);
+}
+.cal:not(.week) .col{width:auto}
+.col.past{background-color:color-mix(in srgb, var(--bg) 50%, transparent)}
+.ev{position:absolute; border-radius:6px; padding:4px 7px 4px 9px; text-align:left; overflow:hidden;
+  background:color-mix(in srgb, var(--k) var(--tint), var(--surface)); border-left:3px solid var(--k); color:var(--ink);
+  font-size:12.5px; line-height:1.25; box-shadow:0 0 0 1px var(--surface)}
+.ev:hover{background:color-mix(in srgb, var(--k) calc(var(--tint) + 8%), var(--surface))}
+.ev b{display:block; font-weight:650; font-size:13px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.ev .tm{color:var(--soft); font-variant-numeric:tabular-nums; white-space:nowrap}
+.ev .pl{color:var(--soft); white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.ev.short{display:flex; gap:6px; align-items:center; padding-top:1px; padding-bottom:1px}
+.ev.short b{flex:0 1 auto; min-width:0}
+.ev.short .tm{flex:0 0 auto}
+.ev.done{opacity:.5}
+.ev.live{box-shadow:0 0 0 2px var(--k); z-index:2}
+.ev.work{background:repeating-linear-gradient(135deg, color-mix(in srgb, var(--k) var(--tint), var(--surface)) 0 10px, color-mix(in srgb, var(--k) calc(var(--tint) + 8%), var(--surface)) 10px 20px)}
+.nowline{position:absolute; left:0; right:0; height:0; border-top:2px solid var(--now); z-index:4; pointer-events:none}
+.nowline::before{content:""; position:absolute; left:-6px; top:-7px; width:12px; height:12px; border-radius:50%; background:var(--now)}
+.nowtag{position:absolute; right:6px; top:-9px; font-size:10.5px; font-weight:700; color:#fff; background:var(--now); border-radius:4px; padding:1px 5px; font-variant-numeric:tabular-nums}
+.week .ev{font-size:11.5px} .week .ev b{font-size:12px}
+
+/* informações */
+.info-wrap{max-width:760px; margin:0 auto; padding:18px 16px 60px}
+.info-wrap h2{font-size:20px; margin:26px 0 8px; letter-spacing:-.01em}
+.info-wrap h2:first-child{margin-top:4px}
+.info-wrap p{margin:6px 0; color:var(--soft)}
+.box{border:1px solid var(--line); border-radius:12px; padding:12px 14px; margin:10px 0; background:var(--surface)}
+.box h3{margin:0 0 6px; font-size:15.5px}
+.box dl{display:grid; grid-template-columns:auto 1fr; gap:4px 14px; margin:0; font-size:14px}
+.box dt{color:var(--soft)}
+.box dd{margin:0}
+.check{list-style:none; margin:0; padding:0}
 .check li{border-top:1px solid var(--line)}
-.check label{display:grid; grid-template-columns:26px 1fr; gap:10px; padding:12px 0; cursor:pointer; align-items:start}
-.check input{width:20px; height:20px; margin:3px 0 0; accent-color:var(--pine)}
+.check li:first-child{border-top:0}
+.check label{display:grid; grid-template-columns:24px 1fr; gap:10px; padding:10px 0; cursor:pointer}
+.check input{width:18px; height:18px; margin:2px 0 0; accent-color:var(--accent)}
 .check input:checked + span{text-decoration:line-through; color:var(--soft)}
-.check small{display:block; color:var(--soft); font-size:14px}
-.tablewrap{overflow-x:auto; margin:12px 0 0}
-table{border-collapse:collapse; width:100%; font-size:15px}
-th,td{text-align:left; padding:8px 10px 8px 0; border-top:1px solid var(--line); vertical-align:top}
-th{font-family:var(--ui); font-size:10.5px; letter-spacing:.12em; text-transform:uppercase; color:var(--soft); font-weight:600; border-top:0}
-td.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.check small{display:block; color:var(--soft); font-size:13px}
+table{width:100%; border-collapse:collapse; font-size:14px}
+th,td{text-align:left; padding:7px 8px 7px 0; border-top:1px solid var(--line); vertical-align:top}
+th{border-top:0; font-size:11px; text-transform:uppercase; letter-spacing:.06em; color:var(--soft)}
+td.n{text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap}
+.legend{display:flex; flex-wrap:wrap; gap:6px 14px; font-size:13px; color:var(--soft); margin-top:10px}
+.legend span::before{content:""; display:inline-block; width:10px; height:10px; border-radius:3px; background:var(--k); margin-right:6px; vertical-align:-1px}
 
-/* ---------- virar a página ---------- */
-.pager{
-  position:fixed; left:0; right:0; bottom:0; z-index:20;
-  background:color-mix(in srgb, var(--paper) 94%, transparent);
-  backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px);
-  border-top:1px solid var(--line);
-  padding:10px 14px calc(10px + env(safe-area-inset-bottom));
-}
-.pager-inner{max-width:820px; margin:0 auto; display:grid; grid-template-columns:1fr auto 1fr; gap:10px; align-items:center}
-.pager a{
-  text-decoration:none; font-family:var(--ui); font-size:13px; padding:10px 12px;
-  border:1px solid var(--line); border-radius:10px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
-}
-.pager a.next{text-align:right; background:var(--pine); color:var(--page); border-color:var(--pine)}
-.pager a[aria-disabled="true"]{visibility:hidden}
-.pager .pg{font-family:var(--display); font-style:italic; color:var(--soft); font-size:14px}
-.sim{font-family:var(--ui); font-size:12px; color:var(--soft); margin:18px 0 0}
-.sim a{color:var(--pine)}
+/* detalhe do evento */
+dialog{border:0; padding:0; background:transparent; max-width:none; max-height:none; width:100%; height:100%; margin:0}
+dialog::backdrop{background:rgba(10,10,20,.4)}
+.sheet{position:absolute; left:0; right:0; bottom:0; max-height:86dvh; overflow:auto; background:var(--surface); color:var(--ink);
+  border-radius:16px 16px 0 0; padding:8px 18px calc(22px + env(safe-area-inset-bottom)); box-shadow:var(--shadow); animation:up .22s ease}
+@keyframes up{from{transform:translateY(30px); opacity:0}}
+@media (min-width:760px){ .sheet{left:auto; top:0; width:420px; max-height:none; border-radius:0; animation:none; padding-top:18px} }
+@media (prefers-reduced-motion:reduce){ .sheet{animation:none} .card .lbl i{animation:none} }
+.grab{width:40px; height:4px; border-radius:4px; background:var(--line); margin:4px auto 12px}
+@media (min-width:760px){ .grab{display:none} }
+.sheet .kind{display:inline-flex; align-items:center; gap:6px; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.06em; color:var(--k)}
+.sheet .kind::before{content:""; width:10px; height:10px; border-radius:3px; background:var(--k)}
+.sheet h2{font-size:22px; margin:6px 0 4px; letter-spacing:-.01em; line-height:1.2; padding-right:36px}
+.sheet .when{color:var(--soft); font-variant-numeric:tabular-nums}
+.sheet .where{display:flex; gap:10px; align-items:center; justify-content:space-between; margin:14px 0 0; padding:10px 12px; border:1px solid var(--line); border-radius:10px}
+.sheet .where span{min-width:0}
+.sheet p{margin:14px 0 0}
+.why{background:color-mix(in srgb, var(--k) 10%, var(--surface)); border-radius:10px; padding:10px 12px}
+.why b{display:block; font-size:11px; letter-spacing:.08em; text-transform:uppercase; color:var(--k); margin-bottom:2px}
+.tags{display:flex; flex-wrap:wrap; gap:6px; margin:14px 0 0; padding:0; list-style:none}
+.tags li{font-size:12px; padding:3px 9px; border-radius:999px; background:var(--line2); color:var(--soft)}
+.tags li.t-ing{background:color-mix(in srgb, var(--c-show) 14%, var(--surface)); color:var(--c-show)}
+.tags li.t-free{background:color-mix(in srgb, var(--c-passeio) 14%, var(--surface)); color:var(--c-passeio)}
+.close{position:absolute; right:12px; top:12px; width:34px; height:34px; border-radius:50%; font-size:22px; line-height:34px; text-align:center; color:var(--soft)}
+.close:hover{background:var(--line2)}
+.daynote{margin:0; padding:8px 16px calc(8px + env(safe-area-inset-bottom)); font-size:13px; color:var(--soft); background:var(--surface); border-top:1px solid var(--line)}
+.daynote b{color:var(--ink)}
+.sim{font-size:12px; color:var(--soft); padding:0 16px 8px}
+.sim a{color:var(--accent)}
 </style>
 </head>
 <body>
-
-<nav class="tabs" aria-label="Capítulos"><div class="tabs-inner" id="tabs"></div></nav>
-<main class="book"><article class="page" id="page" aria-live="polite"></article></main>
-<nav class="pager" aria-label="Virar página"><div class="pager-inner">
-  <a class="prev" id="prev" href="#capa">←</a><span class="pg" id="pg"></span><a class="next" id="next" href="#dia-1">→</a>
-</div></nav>
+<div class="app">
+  <header class="top">
+    <div class="brand"><b>Gramado 2026</b><span id="clock"></span></div>
+    <button class="btn" id="btnHoje">Hoje</button>
+    <div class="seg" role="group" aria-label="Visualização">
+      <button data-v="dia" aria-pressed="true">Dia</button><button data-v="semana" aria-pressed="false">Semana</button>
+    </div>
+  </header>
+  <nav class="days" id="days" aria-label="Dias da viagem"></nav>
+  <section class="cards" id="cards" aria-live="polite"></section>
+  <div id="simbar"></div>
+  <main class="view" id="view"></main>
+  <p class="daynote" id="daynote" hidden></p>
+</div>
+<dialog id="dlg"><div class="sheet" id="sheet"></div></dialog>
 
 <script>
 /* =====================================================================
-   O ROTEIRO — para mudar algo da viagem, edite só este bloco.
-   k: tipo (voo, estrada, passeio, comer, show, descanso)
-   tags: texto simples; comece com "Ingresso" ou "Grátis" para destacar
+   A AGENDA — para mudar algo, edite só este bloco.
+   [início, fim, tipo, título, local, busca no Maps, texto, por quê, tags]
+   tipos: voo, estrada, passeio, comer, show, descanso, trabalho
    ===================================================================== */
+const REUNIAO = ["14:30","15:20","trabalho","Reunião diária","Wyndham Gramado Termas · quarto","",
+  "Cheguem ao hotel até as 14h20 para ligar o notebook com calma. Fone com microfone e o Wi-Fi do quarto testado na véspera.",
+  "Os passeios do dia foram encaixados para vocês estarem de volta ao hotel antes das 14h20 e saírem de novo só depois das 15h20.",
+  ["Seg a sex","Bloqueado"]];
+
 const DIAS = [
-{
-  data:"2026-11-28", dow:"Sáb", titulo:"A <em>chegada</em>", sub:"Do cerrado à serra",
-  intro:"Hoje o dia é de deslocamento, e o roteiro respeita isso: um voo com conexão, a retirada do carro, uma hora e meia de estrada de serra e o check-in. A única coisa marcada para a noite é ver Gramado acender — o resto é chegar bem.",
-  fatos:[["Estrada","~70 km"],["Ao volante","~1h30"],["Pôr do sol","~19h15"]],
-  itens:[
-    {t:"08:30", k:"voo", h:"Aeroporto de Goiânia", l:"GYN · Azul", m:"Aeroporto de Goiânia Santa Genoveva",
-     x:"Chegue com duas horas de folga. O voo tem uma conexão, então despache as malas direto até Caxias do Sul e confira no balcão se a etiqueta saiu com CXJ.",
-     w:"Com conexão, mala despachada errada é o que mais atrasa a retirada do carro lá na ponta.", g:["Check-in on-line abre qua 25/11 às 10h30"]},
-    {t:"10:30", k:"voo", h:"Decolagem para Caxias do Sul", l:"GYN → CXJ · 1 conexão", x:"Pouso previsto às 14h40. Almoce na conexão: em Caxias o aeroporto é pequeno e você vai querer pegar a estrada logo.", g:["Chegada 14h40"]},
-    {t:"15:00", k:"estrada", h:"Retirada do carro na Localiza", l:"Agência Aeroporto de Caxias do Sul", m:"Localiza Aeroporto Caxias do Sul",
-     x:"Reserva para as 15h, vinte minutos depois do pouso — o balcão fica no próprio aeroporto. Leve CNH e cartão de crédito no nome do motorista. Antes de sair, fotografe o carro inteiro (rodas e para-choques incluídos) e o painel com o nível de combustível.",
-     w:"O endereço da reserva diz “São Leopoldo”, mas é o bairro São Leopoldo, em Caxias — é ali mesmo, no aeroporto, não na cidade de São Leopoldo.", g:["SUV compacto automático","Franquia 200 km/dia"]},
-    {t:"15:30", k:"estrada", h:"A estrada até Gramado", l:"BR-116 até Nova Petrópolis, depois RS-235", m:"Wyndham Gramado Termas Resort",
-     x:"São cerca de 70 km. O primeiro trecho, pela BR-116, desce em curvas até a ponte do rio Caí e sobe de novo para Nova Petrópolis; dali em diante a RS-235 é mais suave. Vá sem pressa, com farol baixo aceso.",
-     w:"O hotel fica justamente na RS-235, antes da cidade: você chega a ele sem precisar atravessar o centro de Gramado num sábado de Natal Luz.", g:["~70 km","~1h30"]},
-    {t:"17:15", k:"descanso", h:"Check-in no Wyndham Gramado Termas", l:"Linha Ávila, 801 · Carazal", m:"Wyndham Gramado Termas Resort",
-     x:"Check-in a partir das 15h. Desfaça as malas, tome um banho e descanse uma hora. O resort fica a uns 5 km do centro.", g:["8 noites"]},
-    {t:"19:00", k:"estrada", h:"Descer para o centro", l:"Estacione perto da Av. Borges de Medeiros", m:"Palácio dos Festivais Gramado",
-     x:"Sábado é o dia mais cheio da semana. Saia com uma hora de antecedência e aceite o primeiro estacionamento pago que aparecer.", g:["~5 km"]},
-    {t:"20:00", k:"show", h:"Show de Acendimento das Luzes", l:"Em frente ao Palácio dos Festivais", m:"Palácio dos Festivais Gramado",
-     x:"Todo dia, às 20h, a cidade acende de uma vez, com música. Dura poucos minutos e é de graça.",
-     w:"É o melhor primeiro capítulo possível: você chega cansado, não precisa de ingresso, e em dez minutos entende por que veio em época de Natal Luz.", g:["Grátis","Todos os dias, 20h"]},
-    {t:"20:30", k:"comer", h:"Jantar de massas no centro", l:"Arredores da Rua Coberta", m:"Rua Coberta Gramado",
-     x:"Uma cantina italiana a pé do Palácio: massa fresca, sopa de capeletti, vinho ou suco de uva da serra. Depois, uma volta pela Rua Coberta iluminada e cama cedo.",
-     w:"Comida de imigrante italiano é a alma da serra — e é reconfortante depois de um dia inteiro de viagem.", g:["Sem reserva? Chegue antes das 20h30"]}
-  ]
-},
-{
-  data:"2026-11-29", dow:"Dom", titulo:"Gramado <em>a pé</em>", sub:"O clássico, com calma",
-  intro:"O carro fica parado quase o dia todo. É o dia de conhecer a Gramado de cartão-postal: o lago entre pinheiros, a igreja de pedra, as ruas de hortênsias e, à tarde, o cortejo de Natal passando na avenida.",
-  fatos:[["Estrada","~20 km"],["A pé","bastante"],["Destaque","Parada de Natal, 16h"]],
-  itens:[
-    {t:"09:00", k:"passeio", h:"Lago Negro", l:"Rua A. J. Renner", m:"Lago Negro Gramado",
-     x:"Dê a volta completa a pé pela trilha plana que contorna o lago — meia hora, sem pressa. Há pedalinhos, mas a caminhada é mais bonita e ninguém se molha.",
-     w:"Os pinheiros vieram da Floresta Negra, na Alemanha, e de manhã cedo o lago ainda é um espelho. No domingo, depois das 10h, lota.", g:["Grátis","Estacionamento na rua"]},
-    {t:"10:30", k:"passeio", h:"O centro histórico", l:"Igreja São Pedro · Rua Torta · Praça Major Nicoletti", m:"Igreja Matriz São Pedro Gramado",
-     x:"Deixe o carro num estacionamento do centro e esqueça dele. Comece pela Igreja Matriz de pedra, desça a Rua Torta em zigue-zague entre canteiros e termine na praça.",
-     w:"Tudo fica a poucas quadras, e é caminhando que se percebe o cuidado da cidade: floreiras, telhados, vitrines.", g:["Grátis"]},
-    {t:"11:30", k:"show", h:"Música no Palco da Rua Coberta", l:"Rua Coberta", m:"Rua Coberta Gramado",
-     x:"Aos sábados e domingos há apresentação extra às 11h30. Um café, um chocolate quente e coral de Natal.", g:["Grátis","Sáb e dom, 11h30"]},
-    {t:"12:30", k:"comer", h:"Almoço de galeto al primo canto", l:"Sugestão: Casa di Paolo · Rua Garibaldi, 23", m:"Casa di Paolo Gramado",
-     x:"Galeteria é a mesa farta dos italianos da serra: galeto assado, massa, polenta, salada de radicci com bacon e sagu de sobremesa. Não é churrascaria.",
-     w:"É a refeição mais típica da região e resolve o almoço de domingo sem fila de rodízio.", g:["Chegue antes das 12h30"]},
-    {t:"14:15", k:"passeio", h:"Mini Mundo", l:"Rua Horácio Cardoso, 291", m:"Mini Mundo Gramado",
-     x:"Uma cidade inteira em miniatura, com trens que andam, castelos alemães e detalhes escondidos em cada janela. Uma hora basta.",
-     w:"Nasceu no jardim de uma família, em 1983, como presente para os filhos — é pequeno, feito à mão e fica a dez minutos a pé da avenida do desfile.", g:["Ingresso na hora","Aberto 9h–17h"]},
-    {t:"16:00", k:"show", h:"Parada de Natal", l:"Av. Borges de Medeiros", m:"Avenida Borges de Medeiros Gramado",
-     x:"Cortejo de personagens natalinos pela avenida principal, às sextas, sábados e domingos. Garanta um lugar na calçada às 15h30.",
-     w:"É a versão gratuita e à luz do dia do espírito do Natal Luz — e acontece só de sexta a domingo.", g:["Grátis","Sex, sáb e dom"]},
-    {t:"17:00", k:"passeio", h:"Vila de Natal", l:"Praça das Etnias", m:"Praça das Etnias Gramado",
-     x:"Mercado natalino com artesanato, doces e a Casa do Papai Noel. Fique até escurecer: às 20h dá para ver o acendimento de novo, agora sabendo onde se posicionar.", g:["Grátis","Todos os dias, 9h–21h"]},
-    {t:"19:45", k:"comer", h:"Noite de fondue", l:"Reserve uma casa de fondue no centro", m:"fondue Gramado centro",
-     x:"A sequência clássica: queijo, carnes na pedra e chocolate com frutas. Ao reservar, peça a sequência sem camarão — algumas casas incluem.",
-     w:"Fondue em Gramado é quase um rito, e domingo à noite as casas estão mais tranquilas que no sábado.", g:["Reserve com antecedência"]}
-  ]
-},
-{
-  data:"2026-11-30", dow:"Seg", titulo:"Canela e a <em>cascata</em>", sub:"Primeira ida a Canela",
-  intro:"Segunda-feira é o dia mais vazio da semana, e por isso vai para o cartão-postal mais disputado da serra: a Cascata do Caracol. Depois, um teleférico, um strudel numa casa de 1915 e o fim de tarde aos pés da Catedral de Pedra.",
-  fatos:[["Estrada","~60 km"],["Ao volante","~35 min por trecho"],["Destaque","Cascata de 130 m"]],
-  itens:[
-    {t:"08:20", k:"estrada", h:"Saída para Canela", l:"Do hotel ao Parque do Caracol", m:"Parque do Caracol Canela",
-     x:"Atravesse Gramado pela Av. das Hortênsias e siga a Estrada do Caracol. Chegar na abertura faz toda a diferença.", g:["~22 km","~35 min"]},
-    {t:"09:00", k:"passeio", h:"Parque do Caracol", l:"Estrada do Caracol, Canela", m:"Parque do Caracol Canela",
-     x:"A cascata despenca 130 metros num vale de mata fechada. Vá direto ao mirante principal antes dos ônibus de excursão. A escadaria até a base é longa e puxada — o mirante já entrega a vista.",
-     w:"De manhã a luz bate de frente na queda d’água, e segunda cedo você tem o mirante quase só para vocês.", g:["Ingresso na portaria","Abre às 9h"]},
-    {t:"10:45", k:"passeio", h:"Bondinhos Aéreos", l:"Parques da Serra · Estrada da Ferradura, 699", m:"Bondinhos Aéreos Canela",
-     x:"Um teleférico que cruza o vale em três estações, com a cascata inteira à frente. Aventura sentada, seca e sem esforço.",
-     w:"É outro ângulo da mesma cascata — de frente e do alto — e fica a cinco minutos de carro do parque.", g:["Ingresso","~1h"]},
-    {t:"12:00", k:"comer", h:"Castelinho Caracol", l:"Estrada do Caracol, km 3", m:"Castelinho Caracol Canela",
-     x:"Casa-museu de 1915, erguida em madeira de araucária encaixada, sem um único prego. No térreo, o apfelstrudel quente com nata é a razão de muita gente vir.",
-     w:"Fica no caminho de volta e fecha para o almoço das 13h às 14h20 — por isso a parada é antes.", g:["Ingresso simbólico","Fecha 13h–14h20"]},
-    {t:"13:15", k:"comer", h:"Almoço no centro de Canela", l:"Arredores da Praça João Corrêa", m:"Praça João Corrêa Canela",
-     x:"Um bistrô ou cantina perto da praça, com mesa na calçada se o tempo ajudar. Massas, risotos, filé.", g:["Sem pressa"]},
-    {t:"15:00", k:"passeio", h:"Mundo a Vapor", l:"Av. Dom Luiz Guanella, 1247", m:"Mundo a Vapor Canela",
-     x:"O prédio com a locomotiva atravessando a fachada. Dentro, miniaturas de fábricas movidas a vapor funcionando de verdade, com monitores explicando.",
-     w:"Parada opcional de uma hora, coberta — boa carta na manga se a tarde fechar.", g:["Opcional","Aberto 9h–17h"]},
-    {t:"16:30", k:"passeio", h:"Catedral de Pedra", l:"Centro de Canela", m:"Catedral de Pedra Canela",
-     x:"A igreja neogótica com torre de 65 metros que domina a cidade. Entre, depois sente num café da praça e veja a tarde cair.",
-     w:"Canela é menor e mais calma que Gramado; a praça da catedral é onde isso mais se sente.", g:["Grátis"]},
-    {t:"19:30", k:"comer", h:"Jantar em Canela e a catedral iluminada", l:"Centro de Canela", m:"Catedral de Pedra Canela",
-     x:"Jante ali mesmo e, ao sair, veja a catedral acesa contra o céu escuro antes de voltar.",
-     w:"À noite, iluminada, ela é outra — e a volta para o hotel leva só meia hora.", g:["Volta ~30 min"]}
-  ],
-  nota:"Troca possível para a noite: hoje, às 21h, tem Natal Luz in Concert no Palácio dos Festivais (orquestra, coral e solistas; ingresso). Se preferirem, jantem mais cedo em Gramado e deixem a catedral iluminada para terça."
-},
-{
-  data:"2026-12-01", dow:"Ter", titulo:"O dia da <em>aventura</em>", sub:"Vidro, vale e trenó",
-  intro:"Aventura sem uma gota d’água. De manhã, caminhar sobre vidro a 360 metros do chão; à tarde, descer a montanha de trenó. No fim do dia, a cidade se junta para uma caminhada de velas e lanternas.",
-  fatos:[["Estrada","~75 km"],["Emoção","alta"],["Molhar","nada"]],
-  itens:[
-    {t:"08:15", k:"estrada", h:"Saída para o Vale da Ferradura", l:"Do hotel ao Skyglass", m:"Skyglass Canela",
-     x:"Mesmo caminho de ontem, uns minutos adiante do Caracol. Estrada toda asfaltada.", g:["~27 km","~40 min"]},
-    {t:"09:00", k:"passeio", h:"Skyglass Canela", l:"Vale da Ferradura", m:"Skyglass Canela",
-     x:"Uma plataforma de vidro que avança 35 metros além do penhasco, com o rio Caí lá embaixo. Para quem quiser mais: o Abusado, cadeiras suspensas num trilho que contorna a plataforma por fora, com os pés no ar.",
-     w:"É a adrenalina mais “limpa” da serra: não exige preparo, não molha, e a vista do vale em ferradura é das mais bonitas do estado. Cedo, o vidro ainda está sem fila.", g:["Ingresso antecipado","Aberto 9h–18h","Estacionamento pago"]},
-    {t:"11:15", k:"passeio", h:"Parque da Ferradura", l:"Vizinho ao Skyglass", m:"Parque da Ferradura Canela",
-     x:"Mirantes de pedra e trilhas curtas na mata para ver a curva do rio Caí de outros ângulos, com muito menos gente. Leve tênis.",
-     w:"Depois do vidro e do aço, é a mesma paisagem em silêncio.", g:["Ingresso na portaria","~1h"]},
-    {t:"13:00", k:"comer", h:"Almoço colonial em Canela", l:"Sugestão: Cantina 28", m:"Cantina 28 Canela",
-     x:"Buffet de comida da colônia feito no fogão a lenha: massas, polenta, carnes de panela, saladas. Simples e muito bom.",
-     w:"Fica entre o vale e o Alpen Park, e é comida de casa — nada de rodízio.", g:["Fechado às segundas"]},
-    {t:"14:30", k:"passeio", h:"Alpen Park", l:"Rod. Arnaldo Oppitz, Canela", m:"Alpen Park Canela",
-     x:"Parque de montanha sem ingresso de entrada: paga-se por atração ou passaporte. Comecem pelo trenó (carrinho sobre trilho, você controla o freio, 900 m morro abaixo), depois a montanha-russa Alpen Blizzard e as tirolesas sobre a mata.",
-     w:"O trenó é o brinquedo mais divertido da região e dá para ir em dupla. Em dezembro há limite diário de visitantes — compre antes.", g:["Ingresso antecipado","Aberto 9h–17h20","Tudo seco"]},
-    {t:"18:30", k:"show", h:"Caminho de Luzes", l:"Da Praça das Etnias à Rua Coberta", m:"Praça das Etnias Gramado",
-     x:"Só às terças: uma caminhada iluminada que sai da Vila de Natal e vai até a Rua Coberta, onde o palco tem música no mesmo horário.",
-     w:"Acontece uma única vez na semana e cai justamente hoje.", g:["Grátis","Só às terças"]},
-    {t:"20:15", k:"comer", h:"Jantar leve", l:"Centro de Gramado", m:"Rua Coberta Gramado",
-     x:"Sopa no pão, pizza de forno a lenha ou um crepe. O dia foi cheio.", g:[]}
-  ]
-},
-{
-  data:"2026-12-02", dow:"Qua", titulo:"Lavanda e o <em>Grande Desfile</em>", sub:"Manhã lenta, noite grande",
-  intro:"Meio da viagem: dia de acordar sem despertador. Um campo de lavanda, um café colonial que dispensa o jantar e, à noite, o espetáculo mais famoso do Natal Luz — este ano em área coberta, faça chuva ou não.",
-  fatos:[["Estrada","~45 km"],["Ritmo","devagar"],["Destaque","Grande Desfile, 20h"]],
-  itens:[
-    {t:"08:30", k:"descanso", h:"Manhã no resort", l:"Wyndham Gramado Termas", m:"Wyndham Gramado Termas Resort",
-     x:"Café da manhã demorado e nada marcado. O resort tem jardins, área de jogos e, para quem quiser, as piscinas termais cobertas.",
-     w:"Quatro dias cheios pedem uma manhã vazia — é ela que faz o resto da semana render."},
-    {t:"10:30", k:"passeio", h:"Le Jardin Parque de Lavanda", l:"RS-115, saída para Taquara", m:"Le Jardin Parque de Lavanda Gramado",
-     x:"Canteiros de lavanda, estufas, jardins em estilo francês e uma loja de aromas. Passeio tranquilo de uma hora e meia.",
-     w:"A lavanda floresce de outubro a dezembro — vocês pegam o campo roxo, que boa parte do ano não está lá.", g:["Ingresso simbólico","Ter a dom, 9h30–17h30"]},
-    {t:"13:00", k:"comer", h:"Café colonial", l:"Av. das Hortênsias", m:"café colonial Gramado",
-     x:"A mesa que não acaba: pães, cucas, geleias, queijos, salames, tortas, strudel, waffles, chocolate quente. Vá com fome e faça dele o almoço.",
-     w:"É a herança alemã da serra servida de uma vez — e, comendo às 13h, à noite basta um lanche antes do desfile.", g:["Substitui almoço e jantar"]},
-    {t:"15:00", k:"passeio", h:"Chocolate e Belvedere", l:"Av. das Hortênsias", m:"Mirante Belvedere Gramado",
-     x:"Visite uma das fábricas de chocolate da avenida (com vitrine da produção e degustação) e pare no Mirante Belvedere para ver o Vale do Quilombo se abrir lá embaixo.",
-     w:"Ficam no mesmo trecho de avenida, a caminho do hotel.", g:["Mirante grátis"]},
-    {t:"17:00", k:"descanso", h:"Pausa no hotel", l:"", x:"Banho, um agasalho leve para a noite e saída às 18h45."},
-    {t:"19:00", k:"estrada", h:"Chegada ao Expogramado", l:"Av. Borges de Medeiros, 4111", m:"Expogramado Gramado",
-     x:"Estacionamento pago no local. Chegue uma hora antes para entrar e achar o lugar com calma.", g:["~7 km"]},
-    {t:"20:00", k:"show", h:"O Grande Desfile de Natal", l:"Pavilhões do Expogramado", m:"Expogramado Gramado",
-     x:"Carros alegóricos, bailarinos, soldadinhos, renas e o Papai Noel fechando o cortejo. Em 2026 o desfile passou a acontecer dentro dos pavilhões, em área coberta.",
-     w:"É o espetáculo que deu fama ao Natal Luz. Na quarta a plateia é mais calma que no fim de semana, e como é coberto, a noite está garantida.", g:["Ingresso antecipado","Qua, sex e dom, 20h"]}
-  ],
-  nota:"Quer trocar a tarde por neve? O Snowland fica a 600 m do hotel e abre das 10h às 17h: esqui, snowboard, tubing e patinação, com roupa e botas impermeáveis incluídas. Pede o dia quase todo — nesse caso, deixem a lavanda para sábado de manhã."
-},
-{
-  data:"2026-12-03", dow:"Qui", titulo:"Nova Petrópolis e o <em>Nativitaten</em>", sub:"Jardim, mirante e um lago em chamas",
-  intro:"Uma manhã na vizinha de sotaque alemão, com um labirinto de ciprestes e um mirante de onde decolam parapentes. A tarde é de descanso, porque a noite tem ópera, fogo e água — vistos da arquibancada, bem secos.",
-  fatos:[["Estrada","~75 km"],["Lembrete","check-in da volta, 15h20"],["Destaque","Nativitaten, 20h"]],
-  itens:[
-    {t:"09:15", k:"estrada", h:"Saída para Nova Petrópolis", l:"RS-235, sentido Caxias", m:"Praça das Flores Nova Petrópolis",
-     x:"O mesmo caminho da chegada, agora com tempo para olhar a paisagem.", g:["~28 km","~35 min"]},
-    {t:"10:00", k:"passeio", h:"Labirinto Verde e Praça das Flores", l:"Centro de Nova Petrópolis", m:"Labirinto Verde Nova Petrópolis",
-     x:"Um labirinto de ciprestes podados no meio da praça — entrem separados e vejam quem chega primeiro ao centro. Em volta, canteiros e casas em enxaimel.",
-     w:"A cidade se chama Jardim da Serra Gaúcha, e a praça explica o apelido em dez minutos.", g:["Grátis"]},
-    {t:"11:15", k:"passeio", h:"Ninho das Águias", l:"Mirante e rampa de voo livre", m:"Ninho das Águias Nova Petrópolis",
-     x:"Do alto do morro, o vale do rio Caí inteiro. É daqui que saem os voos duplos de parapente — se o vento permitir e der vontade, dá para contratar na hora com os instrutores da rampa.",
-     w:"A vista mais ampla de toda a viagem, de graça. E o parapente é a aventura mais alta possível sem se molhar.", g:["Mirante grátis","Parapente: depende do vento"]},
-    {t:"12:45", k:"comer", h:"Almoço em Nova Petrópolis", l:"Av. 15 de Novembro", m:"restaurante Nova Petrópolis centro",
-     x:"Cozinha de colônia alemã: marreco recheado, joelho de porco, spätzle, repolho roxo, apfelstrudel. Suco de uva integral para acompanhar.",
-     w:"É o único dia do roteiro com comida alemã de verdade.", g:[]},
-    {t:"15:20", k:"voo", h:"Abre o check-in on-line da volta", l:"Aplicativo da Azul", x:"Faltam 72 horas para o voo de domingo. Dois minutos no celular e os assentos ficam garantidos.", g:["Lembrete"]},
-    {t:"15:30", k:"descanso", h:"Tarde no resort", l:"Wyndham Gramado Termas", x:"Descanso. O espetáculo de hoje é ao ar livre: separem agasalho e, se a previsão pedir, capa de chuva."},
-    {t:"18:45", k:"estrada", h:"Saída para o Serra Park", l:"Rua Viação Férrea, 100", m:"Serra Park Gramado",
-     x:"Estacionamento pago no local. Cheguem uma hora antes — a arquibancada é grande e a entrada é lenta.", g:["~7 km"]},
-    {t:"20:00", k:"show", h:"Nativitaten", l:"Lago do Serra Park", m:"Serra Park Gramado",
-     x:"A história do nascimento de Cristo contada com canto lírico, fogos, chamas e águas dançantes sobre o lago.",
-     w:"É o mais emocionante dos espetáculos pagos, e completamente diferente do desfile: lá é festa, aqui é arrepio.", g:["Ingresso antecipado","Céu aberto"]}
-  ],
-  nota:"As fontes divergem sobre os dias do Nativitaten nesta semana (quinta 3/12 aparece em todas; sábado ou domingo, não). Confirmem a sessão na tiqueteira oficial antes de comprar."
-},
-{
-  data:"2026-12-04", dow:"Sex", titulo:"Os <em>cânions</em>", sub:"O passeio mais bonito, o mais longo",
-  intro:"O dia grande. A duas horas e meia do hotel, o planalto simplesmente acaba: o Itaimbezinho é uma fenda de 700 metros de profundidade, com cachoeiras despencando das bordas. As trilhas são planas, pelo alto, e ninguém entra na água.",
-  fatos:[["Estrada","~280 km ida e volta"],["Ao volante","~5h no total"],["Parque","8h–17h"]],
-  itens:[
-    {t:"06:45", k:"estrada", h:"Saída cedo", l:"Gramado → Canela → São Francisco de Paula → Cambará do Sul", m:"Cânion Itaimbezinho Cambará do Sul",
-     x:"Peçam o café da manhã mais cedo ou levem um lanche. São cerca de 115 km de asfalto até Cambará do Sul e mais 21 km de estrada de chão até o parque. Abasteçam em Canela.",
-     w:"A neblina sobe dos cânions ao longo do dia — de manhã é quando eles costumam estar abertos.", g:["~140 km","~2h30"]},
-    {t:"09:30", k:"passeio", h:"Trilha do Vértice", l:"Parque Nacional de Aparados da Serra", m:"Cânion Itaimbezinho Cambará do Sul",
-     x:"1,7 km ida e volta, fácil, com mirantes na borda. O principal fica de frente para a Cascata das Andorinhas, que cai no vazio.",
-     w:"É a primeira vista do cânion, a mais impactante, a 45 minutos de caminhada leve. Se a neblina ameaçar, comecem por ela.", g:["Ingresso + estacionamento","Ter a dom"]},
-    {t:"10:45", k:"passeio", h:"Trilha do Cotovelo", l:"Sai da mesma sede", m:"Cânion Itaimbezinho Cambará do Sul",
-     x:"6 km ida e volta, totalmente plana, pelo campo e pela beira do cânion até o ponto em que ele faz uma curva. Duas horas e meia — ou menos, alugando bicicleta na sede.",
-     w:"É onde se entende o tamanho da coisa: o paredão visto de lado, por quilômetros.", g:["~2h30","Tênis, água e chapéu"]},
-    {t:"13:45", k:"comer", h:"Almoço em Cambará do Sul", l:"Centro", m:"restaurante Cambará do Sul centro",
-     x:"Comida caseira dos campos de cima da serra: feijão mexido, arroz de carreteiro, pinhão quando há.", g:[]},
-    {t:"15:15", k:"estrada", h:"Volta com parada no Lago São Bernardo", l:"São Francisco de Paula", m:"Lago São Bernardo São Francisco de Paula",
-     x:"A meio caminho, um lago cercado de araucárias, bom para esticar as pernas e tomar um café.", g:["~2h até o hotel"]},
-    {t:"18:30", k:"descanso", h:"De volta ao hotel", l:"", x:"Jantem no próprio resort. Amanhã é o último dia inteiro."}
-  ],
-  nota:"Antes de ir, três checagens: 1) previsão do tempo — com neblina fechada não se vê nada, e aí vale trocar este dia com o de sábado; 2) os 21 km finais são de chão e já estiveram em mau estado: perguntem no hotel como está e dirijam devagar com o carro alugado; 3) se preferirem não dirigir, há excursões de dia inteiro saindo de Gramado. Plano B sem estrada: segunda ida a Canela, com o Parque Terra Mágica Florybal e mais tempo na Ferradura."
-},
-{
-  data:"2026-12-05", dow:"Sáb", titulo:"Oliveiras e <em>despedida</em>", sub:"O último dia inteiro",
-  intro:"Dia de fechar a viagem sem correr: as compras que ficaram para depois, uma tarde entre oliveiras na borda do Vale do Quilombo e uma última noite de luzes. E, antes de dormir, tanque cheio e malas quase prontas.",
-  fatos:[["Estrada","~50 km"],["Ritmo","devagar"],["Tarefa","abastecer o carro"]],
-  itens:[
-    {t:"09:30", k:"passeio", h:"Compras na Av. Borges de Medeiros", l:"Centro de Gramado", m:"Avenida Borges de Medeiros Gramado",
-     x:"Chocolates, malhas, couro, enfeites de Natal. De manhã as lojas estão vazias e o estacionamento ainda é fácil.",
-     w:"Sábado à tarde o centro vira um formigueiro; às 9h30 ele é de vocês.", g:[]},
-    {t:"12:15", k:"comer", h:"Almoço no centro", l:"Massas, risotos ou sopa no pão", m:"Rua Coberta Gramado", x:"Algo simples e perto de onde o carro ficou.", g:[]},
-    {t:"13:30", k:"descanso", h:"Malas", l:"Wyndham Gramado Termas", x:"Uma hora de organização agora vale uma manhã tranquila amanhã. Deixem separado só o que vão usar à noite e na viagem."},
-    {t:"15:15", k:"passeio", h:"Olivas de Gramado", l:"Linha Nova, zona rural", m:"Olivas de Gramado",
-     x:"Um olival na beira do cânion do Vale do Quilombo: passeio de trenzinho entre as oliveiras, mirantes, degustação de azeites com pães e queijos, e gramado para sentar e olhar.",
-     w:"É a paisagem mais serena de Gramado, e a luz do fim da tarde sobre o vale é a despedida certa. Fecha às quartas — por isso ficou para hoje.", g:["Ingresso","~14 km do centro","Confirme o horário de fechamento"]},
-    {t:"18:30", k:"estrada", h:"Abastecer", l:"Posto na RS-235", m:"posto de combustível Gramado RS-235", x:"Tanque cheio hoje para não procurar posto amanhã cedo.", g:["Devolução com tanque cheio"]},
-    {t:"20:00", k:"show", h:"O último acendimento", l:"Palácio dos Festivais", m:"Palácio dos Festivais Gramado",
-     x:"De volta ao lugar da primeira noite. Depois, jantar de despedida — repitam o lugar de que mais gostaram na semana.",
-     w:"Livro bom termina voltando ao começo.", g:["Grátis"]}
-  ],
-  nota:"Se o cânion ficou para hoje por causa do tempo, o Olivas cabe na sexta à tarde (abre de quinta a terça)."
-},
-{
-  data:"2026-12-06", dow:"Dom", titulo:"A <em>volta</em>", sub:"Da serra ao cerrado",
-  intro:"O carro precisa estar em Caxias às 11h e o voo só sai às 15h20. O roteiro abaixo segue a reserva como está; a nota no fim da página mostra como ganhar duas horas de manhã.",
-  fatos:[["Estrada","~70 km"],["Devolução","11h00"],["Voo","15h20"]],
-  itens:[
-    {t:"07:30", k:"descanso", h:"Último café da manhã", l:"Wyndham Gramado Termas", x:"Café com calma e última conferida no quarto: carregadores, cofre, geladeira."},
-    {t:"08:45", k:"descanso", h:"Check-out", l:"Recepção", x:"O check-out vai até as 12h, mas a devolução do carro manda no horário.", g:["Limite 12h"]},
-    {t:"09:00", k:"estrada", h:"Estrada para Caxias do Sul", l:"RS-235 e BR-116", m:"Aeroporto de Caxias do Sul",
-     x:"O caminho inverso da chegada. Como o hotel fica na saída para Nova Petrópolis, vocês não passam pelo centro.",
-     w:"Hoje de manhã tem a Corrida do Noel na Rua Coberta e na Borges de Medeiros, com ruas fechadas — e vocês já estão do lado certo da cidade.", g:["~70 km","~1h30"]},
-    {t:"10:35", k:"estrada", h:"Completar o tanque", l:"Posto próximo ao aeroporto", m:"posto de combustível perto do Aeroporto de Caxias do Sul", x:"Só para repor o que a serra gastou. Guardem o comprovante.", g:[]},
-    {t:"11:00", k:"estrada", h:"Devolução do carro", l:"Localiza · Aeroporto de Caxias do Sul", m:"Localiza Aeroporto Caxias do Sul",
-     x:"Acompanhem a vistoria e peçam o comprovante de devolução por e-mail antes de sair do balcão.", g:["Reserva: 11h00"]},
-    {t:"11:30", k:"comer", h:"Almoço e espera", l:"Aeroporto de Caxias do Sul", x:"O aeroporto é pequeno. Almocem ali e despachem as malas quando o balcão abrir.", g:["~4h até o voo"]},
-    {t:"15:20", k:"voo", h:"Decolagem para Goiânia", l:"CXJ → GYN · 1 conexão", x:"Chegada prevista em Goiânia às 19h15.", g:["Chegada 19h15"]}
-  ],
-  nota:"Vale um telefonema à Localiza (0800 979 2020): a retirada foi às 15h de sábado, então devolver até as 15h de domingo ainda são as mesmas 8 diárias. Se aceitarem mudar a devolução para 13h, vocês saem do hotel às 11h em vez de 9h e trocam quatro horas de saguão por uma manhã na serra. Confirmem se a alteração pela Smiles não muda o valor."
-}
+{ data:"2026-11-28", titulo:"A chegada", ev:[
+  ["08:30","10:30","voo","Aeroporto de Goiânia","GYN · Azul","Aeroporto de Goiânia Santa Genoveva",
+   "Cheguem com duas horas de folga. O voo tem uma conexão: despachem as malas direto até Caxias do Sul e confiram se a etiqueta saiu com CXJ.",
+   "Mala despachada errada na conexão é o que mais atrasa a retirada do carro.",["Check-in on-line abre qua 25/11, 10h30"]],
+  ["10:30","14:40","voo","Voo para Caxias do Sul","GYN → CXJ · 1 conexão","",
+   "Almocem na conexão: o aeroporto de Caxias é pequeno e o melhor é pegar a estrada logo.","",["Chegada 14h40"]],
+  ["15:00","15:30","estrada","Retirada do carro · Localiza","Aeroporto de Caxias do Sul","Localiza Aeroporto Caxias do Sul",
+   "Levem CNH e cartão de crédito no nome do motorista. Fotografem o carro inteiro e o painel com o combustível antes de sair.",
+   "O endereço da reserva diz “São Leopoldo”, mas é o bairro de Caxias: o balcão fica no próprio aeroporto.",["SUV compacto automático","200 km/dia"]],
+  ["15:30","17:00","estrada","Estrada até Gramado","BR-116 → Nova Petrópolis → RS-235","Wyndham Gramado Termas Resort",
+   "Cerca de 70 km. O trecho da BR-116 desce em curvas até o rio Caí e sobe de novo; depois de Nova Petrópolis a RS-235 é mais suave.",
+   "O hotel fica na RS-235, antes da cidade: vocês chegam sem atravessar o centro num sábado de Natal Luz.",["~70 km","~1h30"]],
+  ["17:00","18:45","descanso","Check-in e descanso","Wyndham Gramado Termas","Wyndham Gramado Termas Resort",
+   "Malas no quarto, banho e uma hora de descanso. Aproveitem para testar o Wi-Fi do quarto para as reuniões da semana.","",["8 noites"]],
+  ["19:00","19:45","estrada","Descer para o centro","Perto da Av. Borges de Medeiros","Palácio dos Festivais Gramado",
+   "Sábado é o dia mais cheio. Aceitem o primeiro estacionamento pago que aparecer.","",["~5 km"]],
+  ["20:00","20:20","show","Show de Acendimento das Luzes","Palácio dos Festivais","Palácio dos Festivais Gramado",
+   "Todo dia às 20h a cidade acende de uma vez, com música.",
+   "Não precisa de ingresso e, em dez minutos, mostra por que vale vir na época do Natal Luz.",["Grátis","Todos os dias"]],
+  ["20:30","22:00","comer","Jantar de massas","Arredores da Rua Coberta","Rua Coberta Gramado",
+   "Uma cantina italiana a pé do Palácio: massa fresca, sopa de capeletti, suco de uva da serra. Depois, uma volta pela Rua Coberta iluminada.","",[]]
+]},
+{ data:"2026-11-29", titulo:"Gramado a pé", ev:[
+  ["09:00","10:00","passeio","Lago Negro","Rua A. J. Renner","Lago Negro Gramado",
+   "Volta completa a pé pela trilha plana que contorna o lago, em uns 30 minutos.",
+   "Os pinheiros vieram da Floresta Negra; de manhã o lago é um espelho e, depois das 10h de domingo, lota.",["Grátis"]],
+  ["10:30","11:30","passeio","Centro histórico","Igreja São Pedro · Rua Torta · praça","Igreja Matriz São Pedro Gramado",
+   "Deixem o carro num estacionamento e façam tudo a pé: igreja de pedra, a Rua Torta em zigue-zague e a Praça Major Nicoletti.","",["Grátis"]],
+  ["11:30","12:15","show","Música na Rua Coberta","Rua Coberta","Rua Coberta Gramado",
+   "Aos sábados e domingos há apresentação extra às 11h30. Um café ou chocolate quente e coral de Natal.","",["Grátis","Sáb e dom"]],
+  ["12:30","14:00","comer","Almoço de galeto","Sugestão: Casa di Paolo · Rua Garibaldi, 23","Casa di Paolo Gramado",
+   "Galeto, massa, polenta, radicci e sagu: a mesa farta dos italianos da serra. Não é churrascaria.","",["Cheguem antes das 12h30"]],
+  ["14:15","15:30","passeio","Mini Mundo","Rua Horácio Cardoso, 291","Mini Mundo Gramado",
+   "Uma cidade inteira em miniatura, com trens que andam e detalhes em cada janela.",
+   "Começou no jardim de uma família em 1983 e fica a dez minutos a pé da avenida da parada.",["Ingresso na hora","9h–17h"]],
+  ["16:00","16:45","show","Parada de Natal","Av. Borges de Medeiros","Avenida Borges de Medeiros Gramado",
+   "Cortejo de personagens natalinos pela avenida. Garantam um lugar na calçada às 15h30.",
+   "É grátis e só acontece de sexta a domingo.",["Grátis","Sex, sáb e dom"]],
+  ["17:00","19:15","passeio","Vila de Natal","Praça das Etnias","Praça das Etnias Gramado",
+   "Mercado natalino com artesanato, doces e a Casa do Papai Noel. Fiquem até escurecer.","",["Grátis","9h–21h"]],
+  ["19:45","21:45","comer","Noite de fondue","Centro de Gramado","fondue Gramado centro",
+   "Queijo, carnes na pedra e chocolate com frutas. Ao reservar, peçam a sequência sem camarão.",
+   "Domingo à noite as casas de fondue estão mais tranquilas que no sábado.",["Reservar"]]
+]},
+{ data:"2026-11-30", titulo:"Canela e a cascata", ev:[
+  ["08:15","09:00","estrada","Estrada para Canela","Hotel → Parque do Caracol","Parque do Caracol Canela",
+   "Pela Av. das Hortênsias e depois a Estrada do Caracol. Chegar na abertura faz diferença.","",["~25 km"]],
+  ["09:00","10:20","passeio","Parque do Caracol","Estrada do Caracol, Canela","Parque do Caracol Canela",
+   "A cascata despenca 130 m num vale de mata fechada. Vão direto ao mirante principal, antes dos ônibus de excursão.",
+   "De manhã a luz bate de frente na queda d’água, e segunda cedo o mirante fica quase vazio.",["Ingresso","Abre às 9h"]],
+  ["10:30","11:30","passeio","Bondinhos Aéreos","Estrada da Ferradura, 699","Bondinhos Aéreos Canela",
+   "Teleférico que cruza o vale com a cascata inteira à frente. Aventura sentada, seca e sem esforço.","",["Ingresso"]],
+  ["11:40","12:20","comer","Strudel no Castelinho Caracol","Estrada do Caracol, km 3","Castelinho Caracol Canela",
+   "Casa-museu de 1915 feita sem um prego, com o apfelstrudel quente mais famoso da região.",
+   "Fecha para almoço às 13h, então a parada é antes.",["Ingresso simbólico"]],
+  ["12:30","12:50","passeio","Catedral de Pedra","Centro de Canela","Catedral de Pedra Canela",
+   "A igreja neogótica de torre de 65 m que domina a cidade.","",["Grátis"]],
+  ["12:50","13:45","comer","Almoço no centro de Canela","Arredores da Praça João Corrêa","Praça João Corrêa Canela",
+   "Bistrô ou cantina perto da praça. Massas, risotos, filé.","",[]],
+  ["13:45","14:20","estrada","Volta ao hotel","Canela → Wyndham","Wyndham Gramado Termas Resort","Saiam no máximo às 13h45.","",["~25 km"]],
+  REUNIAO,
+  ["15:45","17:30","passeio","Chocolate e Mirante Belvedere","Av. das Hortênsias","Mirante Belvedere Gramado",
+   "Uma fábrica de chocolate com produção à vista e degustação, e depois o Belvedere, com o Vale do Quilombo lá embaixo.","",["Mirante grátis"]],
+  ["17:30","19:15","descanso","Descanso","Hotel","","Banho e um agasalho para a noite.","",[]],
+  ["19:30","21:30","comer","Jantar em Gramado","Centro","Rua Coberta Gramado",
+   "Noite livre no centro. Se quiserem programa, vejam se há Natal Luz in Concert às 21h no Palácio dos Festivais (ingresso).","",[]]
+]},
+{ data:"2026-12-01", titulo:"Dia da aventura", ev:[
+  ["08:15","09:00","estrada","Estrada para o Vale da Ferradura","Hotel → Skyglass","Skyglass Canela","Mesmo caminho de ontem, um pouco além do Caracol.","",["~27 km"]],
+  ["09:00","10:30","passeio","Skyglass Canela","Vale da Ferradura","Skyglass Canela",
+   "Plataforma de vidro que avança 35 m além do penhasco, a 360 m do rio. Para quem quiser mais, o Abusado: cadeiras num trilho por fora da plataforma.",
+   "Adrenalina que não molha e não exige preparo. Às 9h o vidro ainda está sem fila.",["Ingresso antecipado","9h–18h"]],
+  ["10:45","12:30","passeio","Alpen Park","Rod. Arnaldo Oppitz, Canela","Alpen Park Canela",
+   "Comecem pelo trenó (900 m morro abaixo, você controla o freio), depois a montanha-russa Alpen Blizzard e as tirolesas sobre a mata.",
+   "As atrações são rápidas: duas horas bastam. Em dezembro há limite diário, então comprem antes.",["Ingresso antecipado","Tudo seco"]],
+  ["12:40","13:40","comer","Almoço colonial","Sugestão: Cantina 28, Canela","Cantina 28 Canela",
+   "Buffet de comida da colônia no fogão a lenha: massas, polenta, carne de panela.","",["Fechado às segundas"]],
+  ["13:45","14:20","estrada","Volta ao hotel","Canela → Wyndham","Wyndham Gramado Termas Resort","","",["~25 km"]],
+  REUNIAO,
+  ["15:30","17:45","descanso","Tarde livre no resort","Wyndham Gramado Termas","","Jardins, um livro, um cochilo. A manhã foi intensa.","",[]],
+  ["18:00","18:30","estrada","Descer para o centro","","Praça das Etnias Gramado","","",["~5 km"]],
+  ["18:30","19:30","show","Caminho de Luzes","Praça das Etnias → Rua Coberta","Praça das Etnias Gramado",
+   "Caminhada iluminada da Vila de Natal até a Rua Coberta, com música no palco.","Só acontece às terças.",["Grátis","Só às terças"]],
+  ["19:45","21:15","comer","Jantar leve","Centro de Gramado","Rua Coberta Gramado","Sopa no pão, pizza de forno a lenha ou crepe.","",[]]
+]},
+{ data:"2026-12-02", titulo:"Lavanda e Grande Desfile", ev:[
+  ["08:00","10:00","descanso","Manhã lenta","Wyndham Gramado Termas","","Café da manhã demorado, sem despertador.","Meio da viagem: uma manhã vazia faz o resto render.",[]],
+  ["10:15","11:45","passeio","Le Jardin · Parque de Lavanda","RS-115, saída para Taquara","Le Jardin Parque de Lavanda Gramado",
+   "Canteiros de lavanda, estufas, jardins franceses e loja de aromas.",
+   "A lavanda floresce de outubro a dezembro: vocês pegam o campo roxo.",["Ingresso simbólico","Ter a dom"]],
+  ["12:00","13:50","comer","Café colonial (almoço)","Av. das Hortênsias","café colonial Gramado",
+   "Pães, cucas, geleias, queijos, tortas, strudel, chocolate quente. Vão com fome: ele vale por almoço e jantar.","",[]],
+  ["13:55","14:20","estrada","Volta ao hotel","","Wyndham Gramado Termas Resort","","",[]],
+  REUNIAO,
+  ["15:30","18:30","descanso","Tarde livre","Wyndham Gramado Termas","",
+   "Descanso antes da noite. Se quiserem neve, o Snowland fica a 600 m do hotel e abre até as 17h, com roupa impermeável incluída.","",[]],
+  ["18:45","19:30","estrada","Chegada ao Expogramado","Av. Borges de Medeiros, 4111","Expogramado Gramado","Estacionamento pago no local. Cheguem com uma hora de antecedência.","",["~7 km"]],
+  ["20:00","21:30","show","Grande Desfile de Natal","Pavilhões do Expogramado","Expogramado Gramado",
+   "Carros alegóricos, bailarinos, soldadinhos, renas e o Papai Noel no fim. Em 2026 acontece em área coberta.",
+   "É o espetáculo que deu fama ao Natal Luz, e na quarta a plateia é mais calma.",["Ingresso antecipado"]]
+]},
+{ data:"2026-12-03", titulo:"Nova Petrópolis e Nativitaten", ev:[
+  ["09:15","10:00","estrada","Estrada para Nova Petrópolis","RS-235","Praça das Flores Nova Petrópolis","O caminho da chegada, agora com tempo para a paisagem.","",["~28 km"]],
+  ["10:00","11:00","passeio","Labirinto Verde e Praça das Flores","Centro de Nova Petrópolis","Labirinto Verde Nova Petrópolis",
+   "Labirinto de ciprestes no meio da praça, com casas em enxaimel ao redor.","",["Grátis"]],
+  ["11:15","12:15","passeio","Ninho das Águias","Mirante e rampa de voo livre","Ninho das Águias Nova Petrópolis",
+   "O vale do rio Caí inteiro visto do alto. Se o vento permitir e der vontade, há voo duplo de parapente com os instrutores da rampa.",
+   "A vista mais ampla da viagem, de graça.",["Grátis","Parapente: depende do vento"]],
+  ["12:30","13:40","comer","Almoço alemão","Nova Petrópolis","restaurante colonial Nova Petrópolis",
+   "Marreco recheado, spätzle, repolho roxo, apfelstrudel e suco de uva integral.","",[]],
+  ["13:45","14:20","estrada","Volta ao hotel","RS-235","Wyndham Gramado Termas Resort","","",["~28 km"]],
+  REUNIAO,
+  ["15:25","15:35","voo","Check-in on-line da volta","App da Azul","","Abre às 15h20, 72 horas antes do voo de domingo. Dois minutos no celular.","",["Lembrete"]],
+  ["15:40","18:30","descanso","Tarde livre","Wyndham Gramado Termas","","O espetáculo da noite é ao ar livre: separem agasalho e, se a previsão pedir, capa de chuva.","",[]],
+  ["18:45","19:30","estrada","Saída para o Serra Park","Rua Viação Férrea, 100","Serra Park Gramado","Estacionamento pago. Cheguem uma hora antes.","",["~7 km"]],
+  ["20:00","21:15","show","Nativitaten","Lago do Serra Park","Serra Park Gramado",
+   "O nascimento de Cristo contado com canto lírico, fogos, chamas e águas dançantes no lago, vistos da arquibancada.",
+   "Diferente do desfile: lá é festa, aqui é arrepio.",["Ingresso antecipado","Confirmem a data"]]
+]},
+{ data:"2026-12-04", titulo:"Compras e oliveiras", ev:[
+  ["09:30","12:00","passeio","Compras na Av. Borges de Medeiros","Centro de Gramado","Avenida Borges de Medeiros Gramado",
+   "Chocolates, malhas, couro e enfeites de Natal.","Sexta de manhã as lojas estão vazias e há vaga para estacionar.",[]],
+  ["12:00","13:30","comer","Almoço no centro","Massas, risotos ou sopa no pão","Rua Coberta Gramado","","",[]],
+  ["13:40","14:05","estrada","Volta ao hotel","","Wyndham Gramado Termas Resort","","",[]],
+  REUNIAO,
+  ["15:30","16:00","estrada","Estrada para o Olivas","Linha Nova, zona rural","Olivas de Gramado","","",["~20 km"]],
+  ["16:00","18:00","passeio","Olivas de Gramado","Linha Nova","Olivas de Gramado",
+   "Olival na borda do Vale do Quilombo: trenzinho entre as oliveiras, mirantes e degustação de azeites com pães e queijos.",
+   "A paisagem mais serena de Gramado, com a luz do fim da tarde. Fecha às quartas e às 18h.",["Ingresso","Confirmem o horário"]],
+  ["18:00","18:30","estrada","Volta ao hotel","","Wyndham Gramado Termas Resort","","",[]],
+  ["18:30","19:15","descanso","Adiantar as malas","Hotel","","Amanhã o dia é longo. Deixem quase tudo pronto hoje.","",[]],
+  ["19:15","19:45","estrada","Descer para o centro","","Palácio dos Festivais Gramado","","",[]],
+  ["20:00","20:20","show","O último acendimento","Palácio dos Festivais","Palácio dos Festivais Gramado","De volta ao lugar da primeira noite.","",["Grátis"]],
+  ["20:30","22:00","comer","Jantar de despedida","Centro","Rua Coberta Gramado","Repitam o lugar de que mais gostaram na semana.","",[]]
+]},
+{ data:"2026-12-05", titulo:"Os cânions", ev:[
+  ["06:45","09:15","estrada","Estrada até o Itaimbezinho","Canela → São Francisco de Paula → Cambará do Sul","Cânion Itaimbezinho Cambará do Sul",
+   "Cerca de 115 km de asfalto e 21 km de estrada de chão no fim. Abasteçam em Canela e levem lanche.",
+   "A neblina sobe dos cânions ao longo do dia: de manhã eles costumam estar abertos.",["~140 km","~2h30"]],
+  ["09:30","10:20","passeio","Trilha do Vértice","Parque Nacional de Aparados da Serra","Cânion Itaimbezinho Cambará do Sul",
+   "1,7 km ida e volta, fácil, com mirantes na borda. O principal fica de frente para a Cascata das Andorinhas.",
+   "É a primeira vista, a mais impactante. Se a neblina ameaçar, comecem por ela.",["Ingresso + estacionamento"]],
+  ["10:30","13:00","passeio","Trilha do Cotovelo","Mesma sede","Cânion Itaimbezinho Cambará do Sul",
+   "6 km ida e volta, plana, pela beira do cânion. Dá para alugar bicicleta na sede.","Aqui se vê o paredão de lado, por quilômetros.",["Tênis, água e chapéu"]],
+  ["13:30","14:30","comer","Almoço em Cambará do Sul","Centro","restaurante Cambará do Sul centro","Comida caseira dos campos de cima da serra.","",[]],
+  ["14:45","16:00","estrada","Estrada até São Francisco de Paula","","Lago São Bernardo São Francisco de Paula","","",[]],
+  ["16:00","16:40","passeio","Lago São Bernardo","São Francisco de Paula","Lago São Bernardo São Francisco de Paula","Lago cercado de araucárias. Pernas esticadas e um café.","",[]],
+  ["16:45","18:00","estrada","Estrada até Gramado","","Wyndham Gramado Termas Resort","","",[]],
+  ["18:00","18:20","estrada","Abastecer","Posto na RS-235","posto de combustível Gramado RS-235","Tanque cheio hoje para não procurar posto amanhã cedo.","",["Devolução com tanque cheio"]],
+  ["19:30","21:00","comer","Jantar no resort","Wyndham Gramado Termas","","Sem estrada à noite. Fechem as malas depois.","",[]]
+], nota:"O parque abre de terça a domingo, das 8h às 17h. Os 21 km finais são de chão: perguntem no hotel como está a estrada. Se amanhecer com neblina fechada, troquem por uma segunda ida a Canela: Parque da Ferradura, Mundo a Vapor e Florybal." },
+{ data:"2026-12-06", titulo:"A volta", ev:[
+  ["07:30","08:30","comer","Último café da manhã","Wyndham Gramado Termas","","Última conferida no quarto: carregadores, cofre, geladeira.","",[]],
+  ["08:45","09:00","descanso","Check-out","Recepção","","","",[]],
+  ["09:00","10:30","estrada","Estrada para Caxias do Sul","RS-235 e BR-116","Aeroporto de Caxias do Sul",
+   "O caminho inverso da chegada, sem passar pelo centro.","Hoje de manhã tem a Corrida do Noel, com ruas do centro fechadas.",["~70 km"]],
+  ["10:35","10:55","estrada","Completar o tanque","Posto perto do aeroporto","posto de combustível perto do Aeroporto de Caxias do Sul","Guardem o comprovante.","",[]],
+  ["11:00","11:30","estrada","Devolução do carro","Localiza · Aeroporto de Caxias do Sul","Localiza Aeroporto Caxias do Sul",
+   "Acompanhem a vistoria e peçam o comprovante de devolução por e-mail.","",["Reserva: 11h"]],
+  ["11:30","15:00","comer","Almoço e espera","Aeroporto de Caxias do Sul","","Almocem e despachem as malas quando o balcão abrir.","",[]],
+  ["15:20","19:15","voo","Voo para Goiânia","CXJ → GYN · 1 conexão","","Chegada prevista às 19h15.","",["Chegada 19h15"]]
+], nota:"Se a Localiza aceitar devolver às 13h (ainda dentro das 8 diárias, já que a retirada foi às 15h), vocês ganham duas horas de manhã na serra. Telefone 0800 979 2020." }
 ];
 
 const RESERVAS = [
-  {h:"Voo de ida", linhas:[["Quando","Sáb, 28/11 · 10h30 → 14h40"],["Trecho","Goiânia (GYN) → Caxias do Sul (CXJ)"],["Cia","Azul · 1 conexão"],["Check-in","On-line a partir de qua 25/11, 10h30"]]},
-  {h:"Carro", linhas:[["Locadora","Localiza, via Smiles"],["Retirada","Sáb, 28/11 · 15h00 · Aeroporto de Caxias do Sul"],["Devolução","Dom, 6/12 · 11h00 · mesmo local"],["Carro","SUV compacto automático (Fiat Pulse 1.0 Turbo ou similar)"],["Franquia","200 km por dia · 8 diárias"],["Telefone","0800 979 2020"]]},
-  {h:"Hotel", linhas:[["Onde","Wyndham Gramado Termas Resort & Spa"],["Endereço","Estrada Municipal Linha Ávila, 801 · Carazal · Gramado"],["Estadia","28/11 a 6/12 · 8 noites"],["Horários","Check-in a partir das 15h · check-out até 12h"]]},
-  {h:"Voo de volta", linhas:[["Quando","Dom, 6/12 · 15h20 → 19h15"],["Trecho","Caxias do Sul (CXJ) → Goiânia (GYN)"],["Cia","Azul · 1 conexão"],["Check-in","On-line a partir de qui 3/12, 15h20"]]}
+  ["Voo de ida",[["Quando","Sáb 28/11 · 10h30 → 14h40"],["Trecho","GYN → CXJ · Azul · 1 conexão"],["Check-in","On-line a partir de qua 25/11, 10h30"]]],
+  ["Carro",[["Locadora","Localiza, via Smiles"],["Retirada","Sáb 28/11 · 15h · Aeroporto de Caxias do Sul"],["Devolução","Dom 6/12 · 11h · mesmo local"],["Carro","SUV compacto automático"],["Franquia","200 km/dia · 8 diárias"],["Telefone","0800 979 2020"]]],
+  ["Hotel",[["Onde","Wyndham Gramado Termas Resort & Spa"],["Endereço","Estrada Municipal Linha Ávila, 801 · Carazal"],["Estadia","28/11 a 6/12 · 8 noites"]]],
+  ["Voo de volta",[["Quando","Dom 6/12 · 15h20 → 19h15"],["Trecho","CXJ → GYN · Azul · 1 conexão"],["Check-in","On-line a partir de qui 3/12, 15h20"]]]
 ];
-
 const ANTES = [
-  ["desfile","Comprar o Grande Desfile de Natal","Quarta, 2/12, 20h · Expogramado. Tiqueteira oficial do Natal Luz."],
-  ["nativitaten","Comprar o Nativitaten","Quinta, 3/12, 20h · Serra Park. Confirmar a data na tiqueteira."],
-  ["skyglass","Comprar Skyglass (com ou sem Abusado)","Terça, 1/12, para as 9h."],
-  ["alpen","Comprar passaporte do Alpen Park","Terça, 1/12 à tarde. Em dezembro há limite diário."],
-  ["fondue","Reservar a noite de fondue","Domingo, 29/11, 19h45. Pedir sequência sem camarão."],
-  ["localiza","Ligar para a Localiza sobre a devolução","Pedir devolução às 13h em vez de 11h no dia 6/12."],
-  ["checkin1","Check-in on-line da ida","Quarta, 25/11, a partir das 10h30."],
-  ["docs","Separar CNH e cartão de crédito do motorista","A Localiza pede os dois, no mesmo nome."],
-  ["mala","Mala para a serra em dezembro","Dias amenos, noites frescas: camadas, um agasalho, capa de chuva, tênis para trilha, chapéu e protetor."],
-  ["checkin2","Check-in on-line da volta","Quinta, 3/12, a partir das 15h20 (já em Gramado)."]
+  ["desfile","Comprar o Grande Desfile de Natal","Qua 2/12, 20h · Expogramado"],
+  ["nativitaten","Comprar o Nativitaten","Qui 3/12, 20h · Serra Park (confirmar a data)"],
+  ["skyglass","Comprar o Skyglass","Ter 1/12, para as 9h"],
+  ["alpen","Comprar o passaporte do Alpen Park","Ter 1/12, fim da manhã"],
+  ["fondue","Reservar o fondue","Dom 29/11, 19h45 · sequência sem camarão"],
+  ["wifi","Perguntar ao hotel sobre o Wi-Fi do quarto","Para as reuniões das 14h30, de seg a sex"],
+  ["fone","Levar notebook, carregador e fone com microfone",""],
+  ["localiza","Ligar para a Localiza sobre a devolução","Pedir 13h em vez de 11h no dia 6/12"],
+  ["checkin1","Check-in on-line da ida","Qua 25/11, a partir das 10h30"],
+  ["docs","CNH e cartão de crédito do motorista","No mesmo nome"],
+  ["mala","Mala em camadas","Noites frescas: agasalho, capa de chuva, tênis para trilha, chapéu"]
 ];
-
-const KM = [["28/11","Caxias → hotel → centro",80],["29/11","Lago Negro e centro",20],["30/11","Canela e Caracol",60],["1/12","Ferradura e Alpen Park",75],["2/12","Lavanda e Expogramado",45],["3/12","Nova Petrópolis e Serra Park",75],["4/12","Cânion Itaimbezinho",280],["5/12","Centro e Olivas",50],["6/12","Hotel → Caxias",70]];
+const KM = [["28/11","Caxias → hotel → centro",80],["29/11","Gramado",20],["30/11","Canela, hotel, Belvedere",80],["1/12","Skyglass, Alpen, hotel, centro",75],["2/12","Lavanda, café colonial, Expogramado",45],["3/12","Nova Petrópolis, Serra Park",75],["4/12","Centro, Olivas",55],["5/12","Cânion Itaimbezinho",290],["6/12","Hotel → Caxias",70]];
 
 /* ===================================================================== */
-
-const $ = (s, r=document) => r.querySelector(s);
-const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const START = 6, END = 23;
+const KIND = {voo:"Voo", estrada:"Estrada", passeio:"Passeio", comer:"Refeição", show:"Espetáculo", descanso:"Pausa", trabalho:"Trabalho"};
+const DOW = ["Dom","Seg","Ter","Qua","Qui","Sex","Sáb"];
+const DOWX = ["Domingo","Segunda","Terça","Quarta","Quinta","Sexta","Sábado"];
 const MES = ["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez"];
-const MESX = ["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
-const DOWX = {"Sáb":"Sábado","Dom":"Domingo","Seg":"Segunda-feira","Ter":"Terça-feira","Qua":"Quarta-feira","Qui":"Quinta-feira","Sex":"Sexta-feira"};
-const ROM = ["I","II","III","IV","V","VI","VII","VIII","IX"];
-const KIND = {voo:"voo", estrada:"estrada", passeio:"passeio", comer:"à mesa", show:"espetáculo", descanso:"pausa"};
-
-/* "agora" no fuso de Brasília; ?simular=2026-12-01T15:00 para pré-visualizar */
-function agora(){
-  const sim = new URLSearchParams(location.search).get("simular");
-  if (sim && /^\d{4}-\d{2}-\d{2}(T\d{2}:\d{2})?$/.test(sim)) {
-    const [d, h="12:00"] = sim.split("T"); return {data:d, hora:h, sim:true};
-  }
-  const p = Object.fromEntries(new Intl.DateTimeFormat("en-CA",{timeZone:"America/Sao_Paulo",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hour12:false}).formatToParts(new Date()).map(x=>[x.type,x.value]));
-  return {data:`${p.year}-${p.month}-${p.day}`, hora:`${p.hour==="24"?"00":p.hour}:${p.minute}`};
-}
-const diasEntre = (a,b) => Math.round((Date.parse(b+"T00:00:00Z") - Date.parse(a+"T00:00:00Z"))/864e5);
-const NOW = agora();
-const HOJE_IDX = DIAS.findIndex(d => d.data === NOW.data);
-const dd = d => +d.data.slice(8);
-const mm = d => +d.data.slice(5,7)-1;
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const min = t => { const [h,m] = t.split(":").map(Number); return h*60+m; };
+const hm = m => `${String(Math.floor(m/60)).padStart(2,"0")}:${String(m%60).padStart(2,"0")}`;
+const dayNum = s => Math.round(Date.parse(s+"T00:00:00Z")/864e5);
+const dObj = s => new Date(s+"T12:00:00Z");
 const maps = q => "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(q);
+const HH = () => parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--hh")) || 64;
 
-const ROTAS = ["capa", ...DIAS.map((_,i)=>"dia-"+(i+1)), "notas"];
-
-function tabs(atual){
-  let h = `<a class="tab wide" href="#capa" ${atual==="capa"?'aria-current="page"':""}><small>Livro</small><b>Capa</b></a>`;
-  DIAS.forEach((d,i)=>{
-    const r="dia-"+(i+1);
-    h += `<a class="tab ${i===HOJE_IDX?"today":""}" href="#${r}" ${atual===r?'aria-current="page"':""} aria-label="Capítulo ${i+1}, ${DOWX[d.dow]} ${dd(d)} de ${MESX[mm(d)]}"><small>${d.dow}</small><b>${dd(d)}</b></a>`;
+/* eventos com posição absoluta (minutos desde a época, no fuso de Brasília) */
+const EVENTS = [];
+DIAS.forEach((d,di) => {
+  const base = dayNum(d.data)*1440;
+  d.list = d.ev.map((e,ei) => {
+    const o = {di, ei, s:min(e[0]), f:min(e[1]), k:e[2], h:e[3], l:e[4], m:e[5], x:e[6], w:e[7], g:e[8]||[]};
+    o.S = base + o.s; o.F = base + o.f; EVENTS.push(o); return o;
   });
-  h += `<a class="tab wide" href="#notas" ${atual==="notas"?'aria-current="page"':""}><small>Fim</small><b>Notas</b></a>`;
-  $("#tabs").innerHTML = h;
-  const cur = $('#tabs [aria-current="page"]'); if (cur) cur.scrollIntoView({inline:"center", block:"nearest"});
+  d.work = d.list.some(e => e.k === "trabalho");
+});
+EVENTS.sort((a,b) => a.S - b.S);
+
+/* relógio no fuso de Brasília; ?simular=2026-12-01T14:45 para pré-visualizar */
+const SIM = (() => {
+  const v = new URLSearchParams(location.search).get("simular");
+  if (!v || !/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(v)) return null;
+  return {abs: dayNum(v.slice(0,10))*1440 + min(v.slice(11)), at: Date.now()};
+})();
+function nowAbs(){
+  if (SIM) return SIM.abs + Math.floor((Date.now()-SIM.at)/60000);
+  const p = Object.fromEntries(new Intl.DateTimeFormat("en-CA",{timeZone:"America/Sao_Paulo",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hour12:false}).formatToParts(new Date()).map(x=>[x.type,x.value]));
+  return dayNum(`${p.year}-${p.month}-${p.day}`)*1440 + (+p.hour%24)*60 + (+p.minute);
+}
+const absDate = a => new Date(Math.floor(a/1440)*864e5).toISOString().slice(0,10);
+const todayIdx = () => DIAS.findIndex(d => d.data === absDate(nowAbs()));
+
+function dur(m){
+  if (m < 60) return `${m} min`;
+  if (m < 1440){ const h = Math.floor(m/60), r = m%60; return r ? `${h}h ${r}min` : `${h}h`; }
+  const d = Math.round(m/1440); return d === 1 ? "1 dia" : `${d} dias`;
+}
+const fmtDay = (s, long) => { const o = dObj(s); return `${(long?DOWX:DOW)[o.getUTCDay()]}, ${o.getUTCDate()} ${MES[o.getUTCMonth()]}`; };
+
+/* estado */
+const isWide = () => matchMedia("(min-width:900px)").matches;
+const state = { view:"dia", day:0 };
+(function initState(){
+  const h = location.hash.slice(1), ti = todayIdx(), n = nowAbs();
+  state.day = ti >= 0 ? ti : (n > EVENTS.at(-1).F ? DIAS.length-1 : 0);
+  if (/^dia-\d+$/.test(h)) { const i = +h.slice(4)-1; if (DIAS[i]) state.day = i; }
+  if (h === "semana") state.view = "semana";
+  if (h === "info") state.view = "info";
+})();
+function setHash(){
+  const h = state.view === "dia" ? `dia-${state.day+1}` : state.view;
+  history.replaceState(null, "", location.pathname + location.search + "#" + h);
 }
 
-function itemAtual(i){
-  if (i !== HOJE_IDX) return -1;
-  let k = -1; DIAS[i].itens.forEach((it,j)=>{ if (it.t <= NOW.hora) k = j; }); return k;
+/* faixa de dias */
+function renderDays(){
+  const ti = todayIdx();
+  $("#days").innerHTML = DIAS.map((d,i) => {
+    const o = dObj(d.data), cur = state.view === "dia" && i === state.day;
+    return `<button class="day ${i===ti?"today":""}" data-i="${i}" ${cur?'aria-current="date"':""} aria-label="${fmtDay(d.data,true)}${d.work?", com reunião":""}">
+      ${d.work?'<span class="dot" aria-hidden="true"></span>':""}<small>${DOW[o.getUTCDay()]}</small><b>${o.getUTCDate()}</b></button>`;
+  }).join("") + `<button class="day info" data-i="info" ${state.view==="info"?'aria-current="date"':""}><small>Mais</small><b>Info</b></button>`;
+  const c = $('#days [aria-current="date"]') || $("#days .today");
+  if (c) c.scrollIntoView({inline:"center", block:"nearest"});
+  document.querySelectorAll(".seg button").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === state.view));
 }
 
-function tag(t){
-  const c = /^ingresso/i.test(t) ? "t-ing" : /gr[áa]tis/i.test(t) ? "t-free" : "";
-  return `<li class="${c}">${esc(t)}</li>`;
+/* cartões agora / a seguir */
+function renderCards(){
+  const n = nowAbs(), first = EVENTS[0], last = EVENTS.at(-1);
+  const cur = EVENTS.find(e => e.S <= n && n < e.F);
+  const next = EVENTS.find(e => e.S > n);
+  const card = (e, lbl, live) => {
+    if (!e) return "";
+    const d = DIAS[e.di], same = absDate(n) === d.data;
+    const cd = live ? `termina em ${dur(e.F - n)}` : `começa em ${dur(e.S - n)}`;
+    const pct = live ? Math.round((n - e.S) / (e.F - e.S) * 100) : 0;
+    return `<button class="card" style="--k:var(--c-${e.k})" data-ev="${e.di}.${e.ei}">
+      <div class="lbl">${live?"<i></i>":""}${lbl}</div>
+      <div class="tt">${esc(e.h)}</div>
+      <div class="mt">${same?"":fmtDay(d.data)+" · "}${hm(e.s)}–${hm(e.f)}${e.l?" · "+esc(e.l):""}</div>
+      <div class="cd">${cd}</div>
+      ${live?`<div class="bar"><span style="width:${pct}%"></span></div>`:""}
+    </button>`;
+  };
+  let html;
+  if (n < first.S) {
+    const days = dayNum(DIAS[0].data) - Math.floor(n/1440);
+    html = `<div class="card wide" style="--k:var(--accent)"><div class="lbl">Contagem</div>
+      <div class="tt">${days<=1?"A viagem começa amanhã":"Faltam "+days+" dias"}</div>
+      <div class="mt">Primeiro compromisso: ${esc(first.h)} · sáb 28/11 às ${hm(first.s)}</div></div>`;
+  } else if (n >= last.F) {
+    html = `<div class="card wide" style="--k:var(--accent)"><div class="lbl">Fim</div><div class="tt">Viagem concluída</div><div class="mt">A agenda fica aqui para consulta.</div></div>`;
+  } else {
+    html = (cur ? card(cur, "Agora", true) : `<div class="card"><div class="lbl">Agora</div><div class="tt">Livre</div><div class="mt">Nada marcado neste horário</div></div>`)
+         + card(next, "A seguir", false);
+  }
+  $("#cards").innerHTML = html;
+  $("#simbar").innerHTML = SIM ? `<div class="sim">Simulando a hora · <a href="${location.pathname}">voltar à hora real</a></div>`
+    : (n < first.S ? `<div class="sim">Para ver como fica durante a viagem: <a href="?simular=2026-12-01T14:40#dia-4">simular terça, 1/12, 14h40</a></div>` : "");
+  $("#clock").textContent = `${fmtDay(absDate(n))} · ${hm(((n%1440)+1440)%1440)}${SIM?" (simulado)":""}`;
 }
 
-function capitulo(i){
-  const d = DIAS[i], cur = itemAtual(i), passado = HOJE_IDX > i || (HOJE_IDX === -1 && NOW.data > d.data);
-  const itens = d.itens.map((it,j)=>{
-    const cls = i===HOJE_IDX ? (j<cur?"past":j===cur?"now":"") : "";
-    return `<li class="it ${cls}">
-      <div class="time">${it.t.replace(":","h")}<small>${KIND[it.k]||""}</small></div>
-      <div>
-        ${j===cur?'<span class="badge">Agora</span>':(i===HOJE_IDX&&j===cur+1?'<span class="badge" style="background:var(--pine)">A seguir</span>':"")}
-        <h3>${esc(it.h)}</h3>
-        ${it.l?`<p class="place">${it.m?`<a href="${maps(it.m)}" target="_blank" rel="noopener">${esc(it.l)} ↗</a>`:esc(it.l)}</p>`:""}
-        <p class="txt">${esc(it.x)}</p>
-        ${it.w?`<p class="why"><b>Por que aqui, por que agora</b>${esc(it.w)}</p>`:""}
-        ${it.g&&it.g.length?`<ul class="tags">${it.g.map(tag).join("")}</ul>`:""}
-      </div></li>`;
+/* sobreposição de eventos */
+function layout(list){
+  const out = list.map(e => ({e, col:0, cols:1}));
+  let group = [], end = -1;
+  const flush = () => { const n = Math.max(...group.map(g=>g.col))+1; group.forEach(g => g.cols = n); group = []; };
+  out.forEach(o => {
+    if (o.e.s >= end && group.length) { flush(); end = -1; }
+    const used = new Set(group.filter(g => g.e.f > o.e.s).map(g => g.col));
+    let c = 0; while (used.has(c)) c++;
+    o.col = c; group.push(o); end = Math.max(end, o.e.f);
+  });
+  if (group.length) flush();
+  return out;
+}
+
+function colHTML(i, n){
+  const d = DIAS[i], hh = HH(), ti = todayIdx(), dayStart = dayNum(d.data)*1440;
+  const evs = layout(d.list).map(({e,col,cols}) => {
+    const top = (e.s - START*60) / 60 * hh, h = Math.max((e.f - e.s) / 60 * hh - 2, 20);
+    const short = h < 40, st = n >= e.F ? "done" : (n >= e.S ? "live" : "");
+    const w = 100/cols;
+    return `<button class="ev ${short?"short":""} ${st} ${e.k==="trabalho"?"work":""}" data-ev="${e.di}.${e.ei}"
+      style="--k:var(--c-${e.k}); top:${top}px; height:${h}px; left:calc(${col*w}% + 3px); width:calc(${w}% - 7px)">
+      <b>${esc(e.h)}</b><span class="tm">${hm(e.s)}–${hm(e.f)}</span>${!short && h > 58 && e.l ? `<div class="pl">${esc(e.l)}</div>` : ""}
+    </button>`;
   }).join("");
-  return `
-    <div class="running"><span>Gramado · Diário de viagem</span><span>Capítulo ${ROM[i]}</span></div>
-    <p class="kicker">${DOWX[d.dow]}, ${dd(d)} de ${MESX[mm(d)]}${i===HOJE_IDX?" · hoje":passado?" · já vivido":""}</p>
-    <h2 class="chapter-title">${d.titulo}</h2>
-    <p class="dateline">${esc(d.sub)}</p>
-    <p class="intro">${esc(d.intro)}</p>
-    <ul class="facts">${d.fatos.map(f=>`<li>${esc(f[0])} <b>${esc(f[1])}</b></li>`).join("")}</ul>
-    <div class="orn" aria-hidden="true">❦</div>
-    <ol class="tl">${itens}</ol>
-    ${d.nota?`<p class="note"><b>Nota de margem</b>${esc(d.nota)}</p>`:""}`;
-}
-
-function cartaoHoje(){
-  const ini = DIAS[0].data, fim = DIAS[DIAS.length-1].data;
-  if (HOJE_IDX >= 0){
-    const d = DIAS[HOJE_IDX], cur = itemAtual(HOJE_IDX), prox = d.itens[cur+1], at = d.itens[cur];
-    return `<div class="today-card"><p class="kicker">Hoje · capítulo ${ROM[HOJE_IDX]}</p>
-      <p class="big">${d.titulo}</p>
-      ${at?`<p><b>Agora (${at.t.replace(":","h")}):</b> ${esc(at.h)}</p>`:""}
-      ${prox?`<p><b>A seguir (${prox.t.replace(":","h")}):</b> ${esc(prox.h)}</p>`:`<p>O dia terminou. Boa noite.</p>`}
-      <a class="btn" href="#dia-${HOJE_IDX+1}">Abrir o dia de hoje</a></div>`;
+  let line = "";
+  if (i === ti){
+    const m = n - dayStart;
+    if (m >= START*60 && m <= END*60) line = `<div class="nowline" id="nowline" style="top:${(m-START*60)/60*hh}px"><span class="nowtag">${hm(m)}</span></div>`;
   }
-  if (NOW.data < ini){
-    const n = diasEntre(NOW.data, ini);
-    return `<div class="today-card"><p class="kicker">Contagem</p>
-      <p class="big">${n===1?"Falta 1 dia":"Faltam "+n+" dias"}</p>
-      <p>A viagem começa no sábado, 28 de novembro, às 10h30, em Goiânia. Até lá, a lista do que comprar e reservar está nas notas finais.</p>
-      <a class="btn" href="#dia-1">Ler o primeiro capítulo</a> <a class="btn ghost" href="#notas">Antes de ir</a>
-      <p class="sim">Para ver como o painel fica durante a viagem: <a href="?simular=2026-12-01T15:00#capa">simular terça, 1/12, às 15h</a>.</p></div>`;
+  return `<div class="col ${n >= dayStart + 1440 ? "past" : ""}" data-col="${i}" style="height:${(END-START)*hh}px">${evs}${line}</div>`;
+}
+
+function renderGrid(scroll){
+  const v = $("#view"), n = nowAbs(), ti = todayIdx(), week = state.view === "semana";
+  const idxs = week ? DIAS.map((_,i)=>i) : [state.day];
+  const hours = Array.from({length:END-START}, (_,h) => `<div><span>${String(START+h).padStart(2,"0")}:00</span></div>`).join("");
+  const head = week ? `<div class="ghead"><div class="gcorner"></div>${idxs.map(i => {
+      const d = DIAS[i], o = dObj(d.data);
+      return `<button data-go="${i}" class="${i===ti?"today":""}"><small>${DOW[o.getUTCDay()]}</small><b>${o.getUTCDate()}</b><span class="sub">${esc(d.titulo)}</span></button>`;
+    }).join("")}</div>` : "";
+  v.innerHTML = `<div class="cal ${week?"week":""}" style="--colw:${week?(isWide()?"150px":"128px"):"auto"}">${head}
+    <div class="gbody"><div class="gutter">${hours}</div>${idxs.map(i => colHTML(i, n)).join("")}</div></div>`;
+  const d = DIAS[state.day], note = $("#daynote");
+  if (!week && d.nota){ note.hidden = false; note.innerHTML = `<b>Nota do dia:</b> ${esc(d.nota)}`; } else note.hidden = true;
+  if (scroll !== false) scrollToFocus();
+}
+
+function scrollToFocus(){
+  const v = $("#view"), nl = $("#nowline"), hh = HH(), ti = todayIdx();
+  let y;
+  if (nl && (state.view === "semana" || state.day === ti)) y = nl.offsetTop - v.clientHeight*0.3;
+  else { const d = DIAS[state.view === "semana" ? Math.max(ti,0) : state.day]; y = (d.list[0].s - START*60 - 30)/60*hh; }
+  v.scrollTop = Math.max(0, y);
+  if (state.view === "semana"){
+    const col = document.querySelector(`.col[data-col="${Math.max(ti-1,0)}"]`);
+    v.scrollLeft = col ? Math.max(0, col.offsetLeft - col.parentElement.firstElementChild.offsetWidth) : 0;
   }
-  if (NOW.data > fim) return `<div class="today-card"><p class="kicker">Fim</p><p class="big">Viagem concluída</p><p>O livro fica aqui, para reler.</p></div>`;
-  return "";
 }
 
-function capa(){
-  return `<div class="cover">
-    <div class="frame">
-      <p class="sub">Diário de viagem</p>
-      <h1>Gramado<i>&amp; Canela</i></h1>
-      <svg class="pines" viewBox="0 0 300 70" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" aria-hidden="true">
-        <path d="M0 62 L40 44 L70 54 L112 30 L150 50 L196 26 L236 48 L268 38 L300 56"/>
-        <path d="M58 60 l8 -16 l8 16 z M62 50 l4 -10 l4 10 M140 62 l10 -22 l10 22 z M145 48 l5 -12 l5 12 M222 60 l8 -18 l8 18 z M226 49 l4 -10 l4 10"/>
-        <path d="M0 66 H300" stroke-dasharray="2 5"/>
-      </svg>
-      <p class="dates">28 de novembro a 6 de dezembro de 2026<br>nove capítulos, na época do Natal Luz</p>
-    </div>
-    ${NOW.sim?`<p class="sim">Simulando ${esc(NOW.data.split("-").reverse().join("/"))} às ${esc(NOW.hora)} · <a href="${location.pathname}#capa">voltar à data real</a></p>`:""}
-    ${cartaoHoje()}
-    <h2 class="sec" style="text-align:left">Sumário</h2>
-    <ol class="toc">
-      ${DIAS.map((d,i)=>`<li class="${i===HOJE_IDX?"today":""}"><a href="#dia-${i+1}"><span class="d">${d.dow} ${dd(d)} ${MES[mm(d)]}</span><span class="t">${d.titulo.replace(/<\/?em>/g,"")}<small>${esc(d.sub)}</small></span><span class="n">${ROM[i]}</span></a></li>`).join("")}
-      <li><a href="#notas"><span class="d">Apêndice</span><span class="t">Notas finais<small>Reservas, antes de ir, quilometragem</small></span><span class="n">※</span></a></li>
-    </ol>
-  </div>`;
-}
-
+/* informações */
 function lerCheck(){ try { return JSON.parse(localStorage.getItem("gramado26-check")||"{}"); } catch(e){ return {}; } }
-function notas(){
+function renderInfo(){
   const ck = lerCheck(), total = KM.reduce((s,k)=>s+k[2],0);
-  return `
-    <div class="running"><span>Gramado · Diário de viagem</span><span>Apêndice</span></div>
-    <p class="kicker">Para consultar</p>
-    <h2 class="chapter-title">Notas <em>finais</em></h2>
+  $("#daynote").hidden = true;
+  $("#view").innerHTML = `<div class="info-wrap">
+    <h2>Reuniões</h2>
+    <p>De segunda a sexta (30/11 a 4/12), das 14h30 às 15h20 fica bloqueado, com vocês de volta ao hotel às 14h20. O cânion, que é o dia longo e sem sinal, foi para o sábado.</p>
+    <div class="legend">${Object.entries(KIND).map(([k,v])=>`<span style="--k:var(--c-${k})">${v}</span>`).join("")}</div>
+    <p style="margin-top:14px"><button class="btn" id="ics">Baixar agenda (.ics)</button> <span style="font-size:13px">para importar no celular ou no Outlook</span></p>
 
-    <h2 class="sec">Reservas</h2>
-    <p class="dateline">Os códigos de reserva ficam de fora: esta página é pública. Estão nos e-mails da Azul e da Smiles.</p>
-    ${RESERVAS.map(r=>`<section class="card"><h3>${esc(r.h)}</h3><dl>${r.linhas.map(l=>`<dt>${esc(l[0])}</dt><dd>${esc(l[1])}</dd>`).join("")}</dl></section>`).join("")}
+    <h2>Antes de ir</h2>
+    <div class="box"><ul class="check">${ANTES.map(a=>`<li><label><input type="checkbox" data-k="${a[0]}" ${ck[a[0]]?"checked":""}><span>${esc(a[1])}${a[2]?`<small>${esc(a[2])}</small>`:""}</span></label></li>`).join("")}</ul></div>
 
-    <h2 class="sec">Antes de ir</h2>
-    <p class="dateline">As marcações ficam salvas neste aparelho.</p>
-    <ul class="check">${ANTES.map(a=>`<li><label><input type="checkbox" data-k="${a[0]}" ${ck[a[0]]?"checked":""}><span>${esc(a[1])}<small>${esc(a[2])}</small></span></label></li>`).join("")}</ul>
+    <h2>Reservas</h2>
+    <p>Os códigos de reserva ficaram de fora porque a página é pública. Eles estão nos e-mails da Azul e da Smiles.</p>
+    ${RESERVAS.map(r=>`<div class="box"><h3>${esc(r[0])}</h3><dl>${r[1].map(l=>`<dt>${esc(l[0])}</dt><dd>${esc(l[1])}</dd>`).join("")}</dl></div>`).join("")}
 
-    <h2 class="sec">À mesa</h2>
-    <p>O roteiro foi montado sem churrascarias, sem frutos do mar e sem cervejarias. As refeições giram em torno do que a serra faz melhor fora disso: galeto e massas dos italianos, café colonial e cozinha dos alemães, fondue, sopas, chocolate. Nas casas de fondue, peçam a sequência sem camarão; em Nova Petrópolis, há restaurantes coloniais que não são cervejaria.</p>
+    <h2>Quilometragem</h2>
+    <div class="box"><table><thead><tr><th>Dia</th><th>Trajeto</th><th style="text-align:right">km</th></tr></thead><tbody>
+      ${KM.map(k=>`<tr><td>${k[0]}</td><td>${esc(k[1])}</td><td class="n">${k[2]}</td></tr>`).join("")}
+      <tr><td></td><td><b>Total estimado</b></td><td class="n"><b>${total}</b></td></tr></tbody></table></div>
+    <p>A franquia é de 1.600 km (200 km × 8 diárias). Só o sábado do cânion passa de 200 km num dia.</p>
 
-    <h2 class="sec">Quilometragem</h2>
-    <p class="dateline">Estimativa para conferir com a franquia de 200 km por dia (1.600 km nas 8 diárias).</p>
-    <div class="tablewrap"><table><thead><tr><th>Dia</th><th>Trajeto</th><th>km</th></tr></thead><tbody>
-      ${KM.map(k=>`<tr><td class="num">${k[0]}</td><td>${esc(k[1])}</td><td class="num">${k[2]}</td></tr>`).join("")}
-      <tr><td></td><td><b>Total estimado</b></td><td class="num"><b>${total}</b></td></tr></tbody></table></div>
-    <p>O total fica bem abaixo da franquia. Só o dia do cânion passa de 200 km: vale perguntar no balcão se a franquia é somada no período (o usual) ou contada por dia.</p>
+    <h2>À mesa</h2>
+    <p>Sem churrascarias, frutos do mar ou cervejarias: galeto e massas, café colonial, cozinha alemã, fondue (peçam sem camarão), sopas e chocolate.</p>
 
-    <h2 class="sec">Natal Luz, de graça</h2>
-    <div class="tablewrap"><table><thead><tr><th>O quê</th><th>Quando</th><th>Onde</th></tr></thead><tbody>
-      <tr><td>Show de Acendimento</td><td>Todos os dias, 20h</td><td>Palácio dos Festivais</td></tr>
-      <tr><td>Vila de Natal</td><td>Todos os dias, 9h–21h</td><td>Praça das Etnias</td></tr>
-      <tr><td>Parada de Natal</td><td>Sex, sáb e dom, 16h</td><td>Av. Borges de Medeiros</td></tr>
-      <tr><td>Caminho de Luzes</td><td>Terças, 18h30</td><td>Praça das Etnias → Rua Coberta</td></tr>
-      <tr><td>Palco Rua Coberta</td><td>Ter a dom, 18h30 · sáb e dom também 11h30</td><td>Rua Coberta</td></tr>
-    </tbody></table></div>
-
-    <p class="note"><b>Confira antes de sair</b>Horários e preços foram levantados em novembro de 2026, em parte de guias mais antigos, e mudam na alta temporada. Dois pontos em que as fontes divergem: os dias do Nativitaten nesta semana e o horário da Parada de Natal (o site oficial diz 16h; alguns guias, 15h). A programação oficial está em natalluzdegramado.com.br.</p>`;
+    <h2>Confira antes de sair</h2>
+    <p>Horários e preços foram levantados em novembro de 2026 e mudam na alta temporada. Programação oficial do Natal Luz em natalluzdegramado.com.br.</p>
+  </div>`;
+  $("#ics").onclick = baixarICS;
 }
 
-function render(){
-  let r = location.hash.slice(1);
-  if (!ROTAS.includes(r)) r = "capa";
-  const i = ROTAS.indexOf(r), page = $("#page");
-  page.style.animation = "none"; void page.offsetWidth; page.style.animation = "";
-  page.innerHTML = r==="capa" ? capa() : r==="notas" ? notas() : capitulo(i-1);
-  tabs(r);
-  const prev = $("#prev"), next = $("#next");
-  const nome = k => k<0||k>=ROTAS.length ? "" : ROTAS[k]==="capa" ? "Capa" : ROTAS[k]==="notas" ? "Notas finais" : `${DIAS[k-1].dow} ${dd(DIAS[k-1])}`;
-  prev.href = "#"+(ROTAS[i-1]||r); prev.textContent = "← "+nome(i-1); prev.setAttribute("aria-disabled", i===0);
-  next.href = "#"+(ROTAS[i+1]||r); next.textContent = nome(i+1)+" →"; next.setAttribute("aria-disabled", i===ROTAS.length-1);
-  $("#pg").textContent = r==="capa" ? "" : r==="notas" ? "fim" : `${i} de ${DIAS.length}`;
-  document.title = (r==="capa"||r==="notas" ? "" : `${DIAS[i-1].dow} ${dd(DIAS[i-1])}/${mm(DIAS[i-1])+1} · `) + "Gramado 2026";
-  const alvo = $(".it.now");
-  if (alvo) alvo.scrollIntoView({block:"center"}); else window.scrollTo(0,0);
+/* detalhe do evento */
+function openEvent(key){
+  const [di, ei] = key.split(".").map(Number), e = DIAS[di].list[ei], n = nowAbs();
+  const st = n >= e.F ? "Já passou" : n >= e.S ? `Agora · termina em ${dur(e.F-n)}` : `Começa em ${dur(e.S-n)}`;
+  const sh = $("#sheet");
+  sh.style.setProperty("--k", `var(--c-${e.k})`);
+  sh.innerHTML = `<div class="grab"></div><button class="close" aria-label="Fechar" id="x">×</button>
+    <span class="kind">${KIND[e.k]}</span>
+    <h2>${esc(e.h)}</h2>
+    <div class="when">${fmtDay(DIAS[di].data,true)} · ${hm(e.s)}–${hm(e.f)} (${dur(e.f-e.s)})</div>
+    <div class="when" style="margin-top:2px; font-weight:600; color:var(--k)">${st}</div>
+    ${e.l||e.m?`<div class="where"><span>${esc(e.l||e.m)}</span>${e.m?`<a class="btn" href="${maps(e.m)}" target="_blank" rel="noopener">Mapa ↗</a>`:""}</div>`:""}
+    ${e.x?`<p>${esc(e.x)}</p>`:""}
+    ${e.w?`<p class="why"><b>Por quê</b>${esc(e.w)}</p>`:""}
+    ${e.g.length?`<ul class="tags">${e.g.map(t=>`<li class="${/^ingresso/i.test(t)?"t-ing":/gr[áa]tis/i.test(t)?"t-free":""}">${esc(t)}</li>`).join("")}</ul>`:""}`;
+  const dlg = $("#dlg"); dlg.showModal();
+  $("#x").onclick = () => dlg.close();
+}
+$("#dlg").addEventListener("click", e => { if (e.target.id === "dlg") $("#dlg").close(); });
+
+/* exportar .ics (Brasília = UTC-3, sem horário de verão) */
+function baixarICS(){
+  const z = a => new Date(a*60000 + 3*3600000).toISOString().replace(/[-:]/g,"").slice(0,15)+"Z";
+  const tx = s => String(s||"").replace(/\\/g,"\\\\").replace(/;/g,"\\;").replace(/,/g,"\\,").replace(/\n/g,"\\n");
+  const fold = l => { const o = []; while (l.length > 73){ o.push(l.slice(0,73)); l = " " + l.slice(73); } o.push(l); return o.join("\r\n"); };
+  const stamp = new Date().toISOString().replace(/[-:]/g,"").slice(0,15)+"Z";
+  const lines = ["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//gramado-2026//agenda//PT","CALSCALE:GREGORIAN","X-WR-CALNAME:Gramado 2026"];
+  EVENTS.forEach(e => {
+    lines.push("BEGIN:VEVENT", `UID:${DIAS[e.di].data}-${e.ei}@gramado-2026`, `DTSTAMP:${stamp}`, `DTSTART:${z(e.S)}`, `DTEND:${z(e.F)}`,
+      fold(`SUMMARY:${tx(e.h)}`), fold(`LOCATION:${tx(e.l)}`), fold(`DESCRIPTION:${tx([e.x, e.w].filter(Boolean).join("\n\n"))}`),
+      `CATEGORIES:${tx(KIND[e.k])}`, "END:VEVENT");
+  });
+  lines.push("END:VCALENDAR");
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([lines.join("\r\n")], {type:"text/calendar"}));
+  a.download = "gramado-2026.ics"; document.body.appendChild(a); a.click(); a.remove();
 }
 
-/* abrir direto no dia de hoje durante a viagem */
-if (!location.hash && HOJE_IDX >= 0) history.replaceState(null, "", "#dia-"+(HOJE_IDX+1));
-addEventListener("hashchange", render);
-render();
-
-/* lista "antes de ir" */
+/* render geral */
+function render(scroll){
+  renderDays(); renderCards();
+  if (state.view === "info") renderInfo(); else renderGrid(scroll);
+  setHash();
+}
+document.addEventListener("click", e => {
+  const ev = e.target.closest("[data-ev]"); if (ev){ openEvent(ev.dataset.ev); return; }
+  const day = e.target.closest(".day"); if (day){ if (day.dataset.i === "info") state.view = "info"; else { state.day = +day.dataset.i; state.view = "dia"; } render(); return; }
+  const go = e.target.closest("[data-go]"); if (go){ state.day = +go.dataset.go; state.view = "dia"; render(); return; }
+  const seg = e.target.closest(".seg button"); if (seg){ state.view = seg.dataset.v; render(); return; }
+});
+$("#btnHoje").onclick = () => { const ti = todayIdx(); state.day = ti >= 0 ? ti : 0; if (state.view === "info") state.view = "dia"; render(); };
 document.addEventListener("change", e => {
-  const k = e.target && e.target.dataset && e.target.dataset.k; if (!k) return;
+  const k = e.target.dataset && e.target.dataset.k; if (!k) return;
   const ck = lerCheck(); ck[k] = e.target.checked;
   try { localStorage.setItem("gramado26-check", JSON.stringify(ck)); } catch(err){}
 });
 
-/* virar a página: setas do teclado e deslizar o dedo */
-function virar(dir){ const a = $(dir>0 ? "#next" : "#prev"); if (a.getAttribute("aria-disabled")!=="true") location.hash = a.getAttribute("href"); }
-addEventListener("keydown", e => { if (e.target.tagName==="INPUT") return; if (e.key==="ArrowRight") virar(1); if (e.key==="ArrowLeft") virar(-1); });
+/* deslizar entre dias no modo Dia */
 let sx=0, sy=0, st=0;
-$("#page").addEventListener("touchstart", e => { const t=e.changedTouches[0]; sx=t.clientX; sy=t.clientY; st=Date.now(); }, {passive:true});
-$("#page").addEventListener("touchend", e => {
-  if (e.target.closest(".tablewrap")) return;
+$("#view").addEventListener("touchstart", e => { const t=e.changedTouches[0]; sx=t.clientX; sy=t.clientY; st=Date.now(); }, {passive:true});
+$("#view").addEventListener("touchend", e => {
+  if (state.view !== "dia") return;
   const t=e.changedTouches[0], dx=t.clientX-sx, dy=t.clientY-sy;
-  if (Math.abs(dx)>70 && Math.abs(dx)>Math.abs(dy)*2.2 && Date.now()-st<600) virar(dx<0?1:-1);
+  if (Math.abs(dx)>70 && Math.abs(dx)>Math.abs(dy)*2 && Date.now()-st<600){
+    const ni = state.day + (dx<0?1:-1); if (DIAS[ni]){ state.day = ni; render(); }
+  }
 }, {passive:true});
+addEventListener("keydown", e => {
+  if (state.view !== "dia" || $("#dlg").open) return;
+  if (e.key==="ArrowRight" && DIAS[state.day+1]){ state.day++; render(); }
+  if (e.key==="ArrowLeft" && DIAS[state.day-1]){ state.day--; render(); }
+});
+
+/* acompanhar a hora */
+let lastDay = todayIdx(), lastMin = nowAbs();
+function tick(force){
+  const n = nowAbs(); if (n === lastMin && !force) return; lastMin = n;
+  const ti = todayIdx();
+  if (ti !== lastDay){ if (state.view === "dia" && state.day === lastDay && ti >= 0) state.day = ti; lastDay = ti; render(); return; }
+  renderCards();
+  if (state.view !== "info"){ const v = $("#view"), y = v.scrollTop, x = v.scrollLeft; renderGrid(false); v.scrollTop = y; v.scrollLeft = x; }
+}
+setInterval(tick, 15000);
+document.addEventListener("visibilitychange", () => { if (!document.hidden) tick(true); });
+addEventListener("resize", () => { if (state.view === "semana") renderGrid(false); });
+
+render();
 </script>
 </body>
 </html>
