@@ -195,10 +195,10 @@ dialog::backdrop{background:rgba(10,10,20,.4)}
    [início, fim, tipo, título, local, busca no Maps, texto, por quê, tags]
    tipos: voo, estrada, passeio, comer, show, descanso, trabalho
    ===================================================================== */
-const REUNIAO = ["14:30","15:20","trabalho","Reunião diária","Wyndham Gramado Termas · quarto","",
-  "Cheguem ao hotel até as 14h20 para ligar o notebook com calma. Fone com microfone e o Wi-Fi do quarto testado na véspera.",
-  "Os passeios do dia foram encaixados para vocês estarem de volta ao hotel antes das 14h20 e saírem de novo só depois das 15h20.",
-  ["Seg a sex","Bloqueado"]];
+const REUNIAO = ["14:45","15:00","trabalho","Daily · Squad","Wyndham Gramado Termas · quarto","",
+  "Daily de 15 minutos. Cheguem ao hotel até as 14h35 para ligar o notebook com calma, com fone e o Wi-Fi do quarto testado.",
+  "Os passeios do dia foram encaixados para vocês estarem de volta ao hotel antes das 14h35.",
+  ["Ter a sex","14h45–15h"]];
 
 const DIAS = [
 { data:"2026-11-28", titulo:"A chegada", ev:[
@@ -290,16 +290,20 @@ const DIAS = [
    "Caminhada iluminada da Vila de Natal até a Rua Coberta, com música no palco.","Só acontece às terças.",["Grátis","Só às terças"]],
   ["19:45","21:15","comer","Jantar leve","Centro de Gramado","Rua Coberta Gramado","Sopa no pão, pizza de forno a lenha ou crepe.","",[]]
 ]},
-{ data:"2026-12-02", titulo:"Lavanda e Cara de Mau", ev:[
-  ["08:00","10:20","descanso","Manhã lenta","Wyndham Gramado Termas","","Café da manhã demorado, sem despertador.","Meio da viagem: uma manhã vazia faz o resto render.",[]],
-  ["10:30","11:30","trabalho","Reunião · Planning","Wyndham Gramado Termas · quarto","","Reunião da manhã, no quarto.","A lavanda passou para depois da reunião da tarde: o parque fica aberto até 17h30.",["Trabalho"]],
-  ["11:45","12:05","estrada","Descer para o centro","","Rua Coberta Gramado","","",["~5 km"]],
-  ["12:05","13:50","comer","Almoço e chocolate no centro","Arredores da Rua Coberta","Rua Coberta Gramado",
-   "Massas ou sopa no pão, e na saída uma fábrica de chocolate da Av. Borges de Medeiros.","",[]],
-  ["13:55","14:20","estrada","Volta ao hotel","","Wyndham Gramado Termas Resort","","",[]],
+{ data:"2026-12-02", titulo:"Nova Petrópolis, lavanda e Cara de Mau", ev:[
+  ["08:00","09:10","comer","Café da manhã","Wyndham Gramado Termas","","","",[]],
+  ["09:15","10:00","estrada","Estrada para Nova Petrópolis","RS-235","Praça das Flores Nova Petrópolis","O caminho da chegada, agora com tempo para a paisagem.","",["~28 km"]],
+  ["10:00","11:00","passeio","Labirinto Verde e Praça das Flores","Centro de Nova Petrópolis","Labirinto Verde Nova Petrópolis",
+   "Labirinto de ciprestes no meio da praça, com casas em enxaimel ao redor.","",["Grátis"]],
+  ["11:15","12:15","passeio","Ninho das Águias","Mirante e rampa de voo livre","Ninho das Águias Nova Petrópolis",
+   "O vale do rio Caí inteiro visto do alto. Se o vento permitir e der vontade, há voo duplo de parapente com os instrutores da rampa.",
+   "A vista mais ampla da viagem, de graça. Veio de quinta, que agora tem a reunião de Planning de manhã. Com garoa, a vista pode ficar encoberta.",["Grátis","Parapente: depende do vento"]],
+  ["12:30","13:40","comer","Almoço alemão","Nova Petrópolis","restaurante colonial Nova Petrópolis",
+   "Marreco recheado, spätzle, repolho roxo, apfelstrudel e suco de uva integral.","",[]],
+  ["13:50","14:30","estrada","Volta ao hotel","RS-235","Wyndham Gramado Termas Resort","","",["~28 km"]],
   REUNIAO,
-  ["15:30","16:00","estrada","Estrada para o Le Jardin","RS-115, saída para Taquara","Le Jardin Parque de Lavanda Gramado","","",["~15 km"]],
-  ["16:00","17:20","passeio","Le Jardin · Parque de Lavanda","RS-115, saída para Taquara","Le Jardin Parque de Lavanda Gramado",
+  ["15:10","15:40","estrada","Estrada para o Le Jardin","RS-115, saída para Taquara","Le Jardin Parque de Lavanda Gramado","","",["~15 km"]],
+  ["15:40","17:15","passeio","Le Jardin · Parque de Lavanda","RS-115, saída para Taquara","Le Jardin Parque de Lavanda Gramado",
    "Canteiros de lavanda, estufas, jardins franceses e loja de aromas.",
    "A lavanda floresce de outubro a dezembro: vocês pegam o campo roxo. O parque fecha às 17h30.",["Ingresso simbólico","Ter a dom"]],
   ["17:20","17:50","estrada","Volta ao hotel","","Wyndham Gramado Termas Resort","","",[]],
@@ -309,24 +313,21 @@ const DIAS = [
    "Pizzaria temática de piratas, com rodízio, personagens e apresentações. Na mesa, recusem os sabores com camarão ou atum e peçam os drinks temáticos na versão sem álcool.",
    "O voucher (2 adultos, ambiente Navio) só tinha esta data. Confiram no voucher o horário da reserva.",["Voucher comprado","2 adultos"]]
 ]},
-{ data:"2026-12-03", titulo:"Nova Petrópolis, Skyglass e Nativitaten", ev:[
-  ["09:15","10:00","estrada","Estrada para Nova Petrópolis","RS-235","Praça das Flores Nova Petrópolis","O caminho da chegada, agora com tempo para a paisagem.","",["~28 km"]],
-  ["10:00","11:00","passeio","Labirinto Verde e Praça das Flores","Centro de Nova Petrópolis","Labirinto Verde Nova Petrópolis",
-   "Labirinto de ciprestes no meio da praça, com casas em enxaimel ao redor.","",["Grátis"]],
-  ["11:15","12:15","passeio","Ninho das Águias","Mirante e rampa de voo livre","Ninho das Águias Nova Petrópolis",
-   "O vale do rio Caí inteiro visto do alto. Se o vento permitir e der vontade, há voo duplo de parapente com os instrutores da rampa.",
-   "A vista mais ampla da viagem, de graça.",["Grátis","Parapente: depende do vento"]],
-  ["12:30","13:40","comer","Almoço alemão","Nova Petrópolis","restaurante colonial Nova Petrópolis",
-   "Marreco recheado, spätzle, repolho roxo, apfelstrudel e suco de uva integral.","",[]],
-  ["13:45","14:20","estrada","Volta ao hotel","RS-235","Wyndham Gramado Termas Resort","","",["~28 km"]],
+{ data:"2026-12-03", titulo:"Planning, Skyglass e Nativitaten", ev:[
+  ["08:00","10:20","descanso","Manhã no hotel","Wyndham Gramado Termas","","Café da manhã com calma e o notebook pronto antes das 10h20.","",[]],
+  ["10:30","11:30","trabalho","Reunião · SAFE Planning","Wyndham Gramado Termas · quarto","",
+   "Reunião importante, no quarto, com fone e Wi-Fi testados.","Mudou de quarta para quinta. Por isso Nova Petrópolis foi para quarta de manhã.",["Importante","Trabalho"]],
+  ["11:45","12:05","estrada","Descer para o centro","","Rua Coberta Gramado","","",["~5 km"]],
+  ["12:05","13:45","comer","Almoço no centro de Gramado","Arredores da Rua Coberta","Rua Coberta Gramado",
+   "Massas, risotos ou sopa no pão, e uma volta a pé pela Rua Coberta e pela Rua Torta.","",[]],
+  ["13:55","14:20","estrada","Volta ao hotel","","Wyndham Gramado Termas Resort","","",[]],
   REUNIAO,
-  ["15:25","15:35","voo","Check-in on-line da volta","App da Azul","","Abre às 15h20, 72 horas antes do voo de domingo. Dois minutos no celular.","",["Lembrete"]],
-  ["15:40","16:20","estrada","Estrada para o Vale da Ferradura","Hotel → Skyglass","Skyglass Canela","Levem o agasalho no carro: vocês só voltam ao hotel depois do Nativitaten.","",["~27 km"]],
-  ["16:20","17:30","passeio","Skyglass Canela","Vale da Ferradura","Skyglass Canela",
+  ["15:05","15:45","estrada","Estrada para o Vale da Ferradura","Hotel → Skyglass","Skyglass Canela","Levem o agasalho no carro: vocês só voltam ao hotel depois do Nativitaten. Às 15h20 abre o check-in on-line do voo de volta: quem não dirige faz pelo app da Azul.","",["~27 km"]],
+  ["15:45","17:20","passeio","Skyglass Canela","Vale da Ferradura","Skyglass Canela",
    "Plataforma de vidro que avança 35 m além do penhasco, a 360 m do rio. Para quem quiser mais, o Abusado: cadeiras num trilho por fora da plataforma.",
    "Veio da segunda, que estava com trovoada. Quinta tem 15% de chance de chuva, e no fim da tarde a luz deita sobre o vale. Fecha às 18h.",["Ingresso antecipado","Fecha às 18h"]],
-  ["17:35","18:15","estrada","Estrada até Gramado","Canela → Serra Park","Serra Park Gramado","","",["~25 km"]],
-  ["18:15","19:00","comer","Lanche antes do espetáculo","Perto do Serra Park","Serra Park Gramado","Algo leve perto do Serra Park. O jantar de verdade fica para depois, ou nem precisa.","",[]],
+  ["17:25","18:05","estrada","Estrada até Gramado","Canela → Serra Park","Serra Park Gramado","","",["~25 km"]],
+  ["18:10","19:00","comer","Lanche antes do espetáculo","Perto do Serra Park","Serra Park Gramado","Algo leve perto do Serra Park. O jantar de verdade fica para depois, ou nem precisa.","",[]],
   ["19:00","19:30","estrada","Entrada no Serra Park","Rua Viação Férrea, 100","Serra Park Gramado","Estacionamento pago. Uma hora antes, a arquibancada ainda está tranquila.","",[]],
   ["20:00","21:15","show","Nativitaten","Lago do Serra Park","Serra Park Gramado",
    "O nascimento de Cristo contado com canto lírico, fogos, chamas e águas dançantes no lago, vistos da arquibancada.",
@@ -396,12 +397,12 @@ const RESERVAS = [
 const ANTES = [
   ["desfile","Comprar o Grande Desfile de Natal","Sex 4/12, 20h · Expogramado"],
   ["nativitaten","Comprar o Nativitaten","Qui 3/12, 20h · Serra Park (confirmar a data)"],
-  ["skyglass","Comprar o Skyglass","Qui 3/12, horário das 16h20 (fecha às 18h)"],
+  ["skyglass","Comprar o Skyglass","Qui 3/12, horário das 15h45 (fecha às 18h)"],
   ["alpen","Comprar o passaporte do Alpen Park","Sex 4/12, para as 9h"],
   ["jolimont","Vinícola Jolimont (Tour du Vin) · comprado","Sex 4/12, 11h · conferir o horário no ingresso"],
   ["fondue","Reservar o fondue","Dom 29/11, 19h45 · sequência sem camarão"],
   ["caramau","Voucher do Navio Cara de Mau","Qua 2/12 · 2 adultos · conferir o horário no voucher"],
-  ["wifi","Perguntar ao hotel sobre o Wi-Fi do quarto","Para as reuniões das 14h30, de seg a sex"],
+  ["wifi","Perguntar ao hotel sobre o Wi-Fi do quarto","Para a daily das 14h45 e o Planning de quinta"],
   ["fone","Levar notebook, carregador e fone com microfone",""],
   ["localiza","Ligar para a Localiza sobre a devolução","Pedir 13h em vez de 11h no dia 6/12"],
   ["checkin1","Check-in on-line da ida","Qua 25/11, a partir das 10h30"],
@@ -590,7 +591,7 @@ function renderInfo(){
   $("#daynote").hidden = true;
   $("#view").innerHTML = `<div class="info-wrap">
     <h2>Reuniões</h2>
-    <p>De segunda a sexta (30/11 a 4/12), das 14h30 às 15h20 fica bloqueado, com vocês de volta ao hotel às 14h20. Terça e quarta também têm reunião das 10h30 às 11h30, então nesses dias a manhã fica no hotel e os passeios vão para a tarde. O cânion, que é o dia longo e sem sinal, foi para o sábado.</p>
+    <p>De terça a sexta (1/12 a 4/12), a daily é das 14h45 às 15h, com vocês de volta ao hotel às 14h35. Terça e quinta também têm reunião das 10h30 às 11h30, então nesses dias a manhã fica no hotel. O cânion, que é o dia longo e sem sinal, foi para o sábado.</p>
     <div class="legend">${Object.entries(KIND).map(([k,v])=>`<span style="--k:var(--c-${k})">${v}</span>`).join("")}</div>
     <p style="margin-top:14px"><button class="btn" id="ics">Baixar agenda (.ics)</button> <span style="font-size:13px">para importar no celular ou no Outlook</span></p>
 
