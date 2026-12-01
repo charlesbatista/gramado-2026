@@ -317,14 +317,13 @@ const DIAS = [
    "Tarde sem compromisso depois da reunião importante. Às 15h20 abre o check-in on-line do voo de volta: façam pelo app da Azul.","",["Check-in do voo às 15h20"]],
   ["17:45","18:05","estrada","Descer para o centro","","Praça das Etnias Gramado","","",["~5 km"]],
   ["18:10","19:40","passeio","Vila de Natal ao entardecer","Praça das Etnias","Praça das Etnias Gramado",
-   "Mercado natalino com artesanato, doces e a Casa do Papai Noel, com as luzes começando a acender. Um lanche por ali segura até o fim do concerto.","",["Grátis","Até 21h"]],
+   "Mercado natalino com artesanato, doces e a Casa do Papai Noel, com as luzes começando a acender.","",["Grátis","Até 21h"]],
   ["20:00","20:20","show","Acendimento das Luzes","Palácio dos Festivais","Palácio dos Festivais Gramado",
-   "O show diário que acende a cidade, a poucos passos do concerto.","",["Grátis"]],
-  ["21:00","22:15","show","Natal Luz in Concert","Palácio dos Festivais","Palácio dos Festivais Gramado",
-   "A Orquestra Sinfônica de Gramado, coral e solistas tocando os grandes clássicos de Natal, em teatro coberto.",
-   "Só tem oito sessões na temporada, todas às 21h. Confiram na tiqueteira do Natal Luz se há sessão na quinta, 3/12. Se não houver, troquem por um jantar com calma no centro.",["Ingresso antecipado","Confirmem a data"]]
+   "O show diário que acende a cidade.","",["Grátis"]],
+  ["20:30","22:00","comer","Jantar no centro","Arredores da Rua Coberta","Rua Coberta Gramado",
+   "Jantar com calma depois do acendimento, com a cidade toda iluminada.","",[]]
 ]},
-{ data:"2026-12-04", titulo:"Trenó, vinho, oliveiras e Desfile", ev:[
+{ data:"2026-12-04", titulo:"Trenó, vinho e oliveiras", ev:[
   ["08:30","09:00","estrada","Estrada para o Alpen Park","Hotel → Canela","Alpen Park Canela","Cheguem na abertura, antes das filas.","",["~20 km"]],
   ["09:00","10:40","passeio","Alpen Park","Rod. Arnaldo Oppitz, Canela","Alpen Park Canela",
    "Comecem pelo trenó (900 m morro abaixo, você controla o freio), depois a montanha-russa Alpen Blizzard e as tirolesas sobre a mata.",
@@ -344,12 +343,9 @@ const DIAS = [
    "Olival na borda do Vale do Quilombo: trenzinho entre as oliveiras, mirantes e gramado para sentar e ver o vale. A degustação de azeites e o restaurante são opcionais.",
    "Sexta é o dia útil com menos chance de chuva (10%), e o fim da tarde dá a melhor luz sobre o vale. Fecha às 18h.",["Ingresso","Fecha às 18h"]],
   ["17:55","18:25","estrada","Volta ao hotel","","Wyndham Gramado Termas Resort","","",["~20 km"]],
-  ["18:25","19:00","descanso","Banho e malas","Hotel","","Amanhã o dia começa às 6h45. Deixem quase tudo pronto e um lanche separado para a estrada.","",[]],
-  ["19:00","19:30","estrada","Chegada ao Expogramado","Av. Borges de Medeiros, 4111","Expogramado Gramado","Estacionamento pago no local. Cheguem com uma hora de antecedência.","",["~7 km"]],
-  ["20:00","21:30","show","Grande Desfile de Natal","Pavilhões do Expogramado","Expogramado Gramado",
-   "Carros alegóricos, bailarinos, soldadinhos, renas e o Papai Noel no fim. Em 2026 acontece em área coberta.",
-   "Veio da quarta, que ficou para o Cara de Mau. Fecha a semana com o espetáculo mais famoso do Natal Luz.",["Ingresso antecipado","Sex 4/12"]],
-  ["21:30","22:15","comer","Lanche rápido e cama","Perto do Expogramado","Expogramado Gramado","Algo leve e direto para o hotel: o cânion sai cedo.","",[]]
+  ["18:25","19:15","descanso","Banho e malas","Hotel","","Amanhã o dia começa às 6h45. Deixem quase tudo pronto e um lanche separado para a estrada.","",[]],
+  ["19:30","21:00","comer","Jantar no centro e cama cedo","Centro de Gramado","Rua Coberta Gramado",
+   "Jantar sem pressa e volta cedo ao hotel: a saída para o cânion é às 6h45.","",[]]
 ]},
 { data:"2026-12-05", titulo:"Os cânions", ev:[
   ["06:45","09:15","estrada","Estrada até o Itaimbezinho","Canela → São Francisco de Paula → Cambará do Sul","Cânion Itaimbezinho Cambará do Sul",
@@ -387,8 +383,6 @@ const RESERVAS = [
   ["Voo de volta",[["Quando","Dom 6/12 · 15h20 → 19h15"],["Trecho","CXJ → GYN · Azul · 1 conexão"],["Check-in","On-line a partir de qui 3/12, 15h20"]]]
 ];
 const ANTES = [
-  ["desfile","Comprar o Grande Desfile de Natal","Sex 4/12, 20h · Expogramado"],
-  ["concert","Natal Luz in Concert","Qui 3/12, 21h · Palácio dos Festivais (confirmar se há sessão)"],
   ["alpen","Comprar o passaporte do Alpen Park","Sex 4/12, para as 9h"],
   ["jolimont","Vinícola Jolimont (Tour du Vin) · comprado","Sex 4/12, 11h · conferir o horário no ingresso"],
   ["fondue","Reservar o fondue","Dom 29/11, 19h45 · sequência sem camarão"],
@@ -400,7 +394,7 @@ const ANTES = [
   ["docs","CNH e cartão de crédito do motorista","No mesmo nome"],
   ["mala","Mala em camadas","Noites frescas: agasalho, capa de chuva, tênis para trilha, chapéu"]
 ];
-const KM = [["28/11","Caxias → hotel → centro",80],["29/11","Gramado",20],["30/11","Canela: centro, Caracol, Space Adventure",65],["1/12","Café colonial, Belvedere, centro",30],["2/12","Centro e Cara de Mau",20],["3/12","Centro no almoço e à noite",20],["4/12","Alpen, Jolimont, centro, Olivas, Expogramado",110],["5/12","Cânion Itaimbezinho",290],["6/12","Hotel → Caxias",70]];
+const KM = [["28/11","Caxias → hotel → centro",80],["29/11","Gramado",20],["30/11","Canela: centro, Caracol, Space Adventure",65],["1/12","Café colonial, Belvedere, centro",30],["2/12","Centro e Cara de Mau",20],["3/12","Centro no almoço e à noite",20],["4/12","Alpen, Jolimont, centro, Olivas",105],["5/12","Cânion Itaimbezinho",290],["6/12","Hotel → Caxias",70]];
 
 /* ===================================================================== */
 const START = 6, END = 23;
