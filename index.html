@@ -274,13 +274,13 @@ const DIAS = [
 ]},
 { data:"2026-12-01", titulo:"Chocolate e Caminho de Luzes", ev:[
   ["08:00","10:20","descanso","Manhã no resort","Wyndham Gramado Termas","","Café da manhã sem pressa e o notebook pronto antes das 10h20.","",[]],
-  ["10:30","11:30","trabalho","Reunião · Review","Wyndham Gramado Termas · quarto","","Reunião da manhã, no quarto.","Por causa dela, o Skyglass foi para quinta e o Alpen Park para sexta.",["Trabalho"]],
+  ["10:30","11:30","trabalho","Reunião · Review","Wyndham Gramado Termas · quarto","","Reunião da manhã, no quarto.","Por causa dela, o Alpen Park foi para sexta.",["Trabalho"]],
   ["11:45","12:10","estrada","Estrada para a Av. das Hortênsias","","café colonial Gramado","","",["~8 km"]],
   ["12:10","13:50","comer","Café colonial (almoço)","Av. das Hortênsias","café colonial Gramado",
    "Pães, cucas, geleias, queijos, tortas, strudel, chocolate quente. Vão com fome: ele vale pelo almoço, e o jantar pode ser leve.","",[]],
   ["13:55","14:20","estrada","Volta ao hotel","","Wyndham Gramado Termas Resort","","",[]],
   REUNIAO,
-  ["15:30","16:40","descanso","Descanso no resort","Wyndham Gramado Termas","","Tarde mais leve: o Skyglass foi para quinta.","",[]],
+  ["15:30","16:40","descanso","Descanso no resort","Wyndham Gramado Termas","","Tarde mais leve, depois da daily.","",[]],
   ["16:40","17:00","estrada","Estrada para a Av. das Hortênsias","","Mirante Belvedere Gramado","","",["~10 km"]],
   ["17:00","18:10","passeio","Chocolate e Mirante Belvedere","Av. das Hortênsias","Mirante Belvedere Gramado",
    "Uma fábrica de chocolate com produção à vista e degustação, e depois o Belvedere, com o Vale do Quilombo lá embaixo.",
@@ -314,7 +314,7 @@ const DIAS = [
    "Pizzaria temática de piratas, com rodízio, personagens e apresentações. Na mesa, recusem os sabores com camarão ou atum e peçam os drinks temáticos na versão sem álcool.",
    "O voucher (2 adultos, ambiente Navio) só tinha esta data. Confiram no voucher o horário da reserva.",["Voucher comprado","2 adultos"]]
 ]},
-{ data:"2026-12-03", titulo:"Planning, Skyglass e Nativitaten", ev:[
+{ data:"2026-12-03", titulo:"Planning, zoológico e Nativitaten", ev:[
   ["08:00","10:20","descanso","Manhã no hotel","Wyndham Gramado Termas","","Café da manhã com calma e o notebook pronto antes das 10h20.","",[]],
   ["10:30","11:30","trabalho","Reunião · SAFE Planning","Wyndham Gramado Termas · quarto","",
    "Reunião importante, no quarto, com fone e Wi-Fi testados.","Mudou de quarta para quinta, então a manhã de quinta fica no hotel.",["Importante","Trabalho"]],
@@ -323,11 +323,11 @@ const DIAS = [
    "Massas, risotos ou sopa no pão, e uma volta a pé pela Rua Coberta e pela Rua Torta.","",[]],
   ["13:55","14:20","estrada","Volta ao hotel","","Wyndham Gramado Termas Resort","","",[]],
   REUNIAO,
-  ["15:05","15:45","estrada","Estrada para o Vale da Ferradura","Hotel → Skyglass","Skyglass Canela","Levem o agasalho no carro: vocês só voltam ao hotel depois do Nativitaten. Às 15h20 abre o check-in on-line do voo de volta: quem não dirige faz pelo app da Azul.","",["~27 km"]],
-  ["15:45","17:20","passeio","Skyglass Canela","Vale da Ferradura","Skyglass Canela",
-   "Plataforma de vidro que avança 35 m além do penhasco, a 360 m do rio. Para quem quiser mais, o Abusado: cadeiras num trilho por fora da plataforma.",
-   "Veio da segunda, que estava com trovoada. Quinta tem 15% de chance de chuva, e no fim da tarde a luz deita sobre o vale. Fecha às 18h.",["Ingresso antecipado","Fecha às 18h"]],
-  ["17:25","18:05","estrada","Estrada até Gramado","Canela → Serra Park","Serra Park Gramado","","",["~25 km"]],
+  ["15:05","15:35","estrada","Estrada para o GramadoZoo","Hotel → RS-115, Várzea Grande","GramadoZoo Gramado","Levem o agasalho no carro: vocês só voltam ao hotel depois do Nativitaten. Às 15h20 abre o check-in on-line do voo de volta: quem não dirige faz pelo app da Azul.","",["~15 km"]],
+  ["15:40","17:40","passeio","GramadoZoo","ERS-115, km 35 · Várzea Grande","GramadoZoo Gramado",
+   "Zoológico só de fauna brasileira, com trilhas pela mata. Passeio tranquilo a pé, depois de um dia de reunião.",
+   "Fica no caminho do Serra Park, então a noite do Nativitaten começa ali perto. A última entrada é às 16h: não atrasem.",["Ingresso","Última entrada 16h"]],
+  ["17:45","18:05","estrada","Estrada até o Serra Park","","Serra Park Gramado","","",["~5 km"]],
   ["18:10","19:00","comer","Lanche antes do espetáculo","Perto do Serra Park","Serra Park Gramado","Algo leve perto do Serra Park. O jantar de verdade fica para depois, ou nem precisa.","",[]],
   ["19:00","19:30","estrada","Entrada no Serra Park","Rua Viação Férrea, 100","Serra Park Gramado","Estacionamento pago. Uma hora antes, a arquibancada ainda está tranquila.","",[]],
   ["20:00","21:15","show","Nativitaten","Lago do Serra Park","Serra Park Gramado",
@@ -398,7 +398,7 @@ const RESERVAS = [
 const ANTES = [
   ["desfile","Comprar o Grande Desfile de Natal","Sex 4/12, 20h · Expogramado"],
   ["nativitaten","Comprar o Nativitaten","Qui 3/12, 20h · Serra Park (confirmar a data)"],
-  ["skyglass","Comprar o Skyglass","Qui 3/12, horário das 15h45 (fecha às 18h)"],
+  ["zoo","GramadoZoo (no lugar do Skyglass)","Qui 3/12, chegar antes das 16h, última entrada"],
   ["alpen","Comprar o passaporte do Alpen Park","Sex 4/12, para as 9h"],
   ["jolimont","Vinícola Jolimont (Tour du Vin) · comprado","Sex 4/12, 11h · conferir o horário no ingresso"],
   ["fondue","Reservar o fondue","Dom 29/11, 19h45 · sequência sem camarão"],
@@ -410,7 +410,7 @@ const ANTES = [
   ["docs","CNH e cartão de crédito do motorista","No mesmo nome"],
   ["mala","Mala em camadas","Noites frescas: agasalho, capa de chuva, tênis para trilha, chapéu"]
 ];
-const KM = [["28/11","Caxias → hotel → centro",80],["29/11","Gramado",20],["30/11","Canela: centro, Caracol, Space Adventure",65],["1/12","Café colonial, Belvedere, centro",30],["2/12","Av. das Hortênsias, centro, lavanda, Cara de Mau",60],["3/12","Centro, Skyglass, Serra Park",75],["4/12","Alpen, Jolimont, centro, Olivas, Expogramado",95],["5/12","Cânion Itaimbezinho",290],["6/12","Hotel → Caxias",70]];
+const KM = [["28/11","Caxias → hotel → centro",80],["29/11","Gramado",20],["30/11","Canela: centro, Caracol, Space Adventure",65],["1/12","Café colonial, Belvedere, centro",30],["2/12","Av. das Hortênsias, centro, lavanda, Cara de Mau",60],["3/12","Centro, GramadoZoo, Serra Park",45],["4/12","Alpen, Jolimont, centro, Olivas, Expogramado",95],["5/12","Cânion Itaimbezinho",290],["6/12","Hotel → Caxias",70]];
 
 /* ===================================================================== */
 const START = 6, END = 23;
